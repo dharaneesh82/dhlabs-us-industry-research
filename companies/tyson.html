@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tyson Foods — DHLabs</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <nav><a href="../01_Food_Beverage.html">← Food &amp; Beverage companies</a></nav>
+    <p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+    <h1>Tyson Foods</h1>
+    <p class="subtitle">One of the largest US protein companies. Chicken, beef, pork, and prepared foods.</p>
+
+    <div class="hero-stats">
+      <div class="stat"><div class="label">Total sales FY2024</div><div class="value">$53.3B</div><div class="note">Company reported</div></div>
+      <div class="stat"><div class="label">Beef segment</div><div class="value">$20.5B</div><div class="note">FY2024</div></div>
+      <div class="stat"><div class="label">Chicken segment</div><div class="value">$16.4B</div><div class="note">FY2024</div></div>
+    </div>
+
+    <div class="card">
+      <h2>Company information</h2>
+      <p>Tyson Foods processes chicken, beef, and pork and makes prepared foods (Jimmy Dean, Hillshire Farm, Ball Park, etc.). It runs a vertically integrated chicken system from breeding/feed to processing and packaging.</p>
+      <ul>
+        <li><strong>HQ:</strong> 2200 W. Don Tyson Parkway, Springdale, AR 72762</li>
+        <li><strong>Phone:</strong> (479) 290-4000</li>
+        <li><strong>US footprint (FY2024 10-K):</strong> Chicken ~169 facilities · Beef 12 · Pork 6 · Prepared Foods 37</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>How their chicken factories operate (current process)</h2>
+      <p>From Tyson’s own description (vertical chicken process):</p>
+      <ol>
+        <li>Breeding / hatching</li>
+        <li>Chicks raised by contract farmers</li>
+        <li>Birds transported to processing plants</li>
+        <li>Harvesting / dressing</li>
+        <li>Cutting, deboning, packaging</li>
+        <li>Further-processing (nuggets, strips, patties) where applicable</li>
+        <li>Distribution centers → customers</li>
+      </ol>
+      <div class="callout">Humans are still heavy in cut-up, tray packing, and some further-processing. This is where robotic tray packing / case packing use cases come from.</div>
+    </div>
+
+    <div class="callout">
+      <strong>Factory cards below:</strong> each plant type lists the highest-potential, highest-revenue robotic-arm use cases for that process.
+    </div>
+
+    <div class="card">
+      <h2>Named / notable US plants + high-potential use cases</h2>
+      <div class="factory-box">
+        <h3>Chicken processing network</h3>
+        <div class="loc">Multiple US states · capacity ~42 million head/week · e.g. Dexter, Sedalia, Noel MO (public coverage)</div>
+        <p>Process: receive birds → harvest/dress → cut-up / debone → tray or bulk pack → case → cold ship. Humans still heavy in cut-up, tray packing, further-processing.</p>
+        <div class="usecase-block high">
+          <div class="uc-label">
+            <strong>High-potential use cases</strong>
+            <span class="uc-tag">High potential</span>
+            <span class="uc-tag revenue">High revenue</span>
+            <span class="uc-tag arm">Robotic arm</span>
+          </div>
+          <ol>
+            <li><strong>Tray packing of chicken parts</strong> — pick portions into retail trays to weight/pattern.
+              <span class="why">Why: labor-intensive, cold, repetitive; plants run millions of birds/week — top protein robotics beachhead.</span></li>
+            <li><strong>Case packing of filled trays</strong> — trays into shipping cases.
+              <span class="why">Why: natural next cell after tray pack; high case volume, clear arm fit.</span></li>
+            <li><strong>Cold-room palletizing</strong> — stack cases for DC/truck.
+              <span class="why">Why: harsh environment + heavy lifting; plants will pay for reliability.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="factory-box">
+        <h3>Beef plants</h3>
+        <div class="loc">12 US beef facilities (FY2024) · Beef segment $20.5B</div>
+        <p>Process: receive cattle → harvest → fabrication into cuts → vacuum/combo/case pack → cold ship.</p>
+        <div class="usecase-block high">
+          <div class="uc-label">
+            <strong>High-potential use cases</strong>
+            <span class="uc-tag">High potential</span>
+            <span class="uc-tag revenue">High revenue</span>
+            <span class="uc-tag arm">Robotic arm</span>
+          </div>
+          <ol>
+            <li><strong>Boxed-beef case packing / handling</strong> — place cut packs into cases or handle heavy boxes.
+              <span class="why">Why: heavy product, high injury risk, large plant budgets.</span></li>
+            <li><strong>Palletizing of boxed beef</strong> — cold warehouse staging.
+              <span class="why">Why: high revenue per cell; same pattern across all 12 plants.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="factory-box">
+        <h3>Pork plants</h3>
+        <div class="loc">6 US pork facilities</div>
+        <p>Process: receive hogs → harvest → cut / pack → ship.</p>
+        <div class="usecase-block high">
+          <div class="uc-label">
+            <strong>High-potential use cases</strong>
+            <span class="uc-tag">High potential</span>
+            <span class="uc-tag revenue">High revenue</span>
+            <span class="uc-tag arm">Robotic arm</span>
+          </div>
+          <ol>
+            <li><strong>Cut packing / case packing</strong> and <strong>palletizing</strong> in cold rooms.
+              <span class="why">Why: same labor/injury drivers as beef; fewer sites but still high volume.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="factory-box">
+        <h3>Prepared Foods plants</h3>
+        <div class="loc">37 US facilities · Jimmy Dean, Hillshire, Ball Park, etc.</div>
+        <p>Process: further-process proteins → form/cook/freeze → primary pack → case → distribute.</p>
+        <div class="usecase-block high">
+          <div class="uc-label">
+            <strong>High-potential use cases</strong>
+            <span class="uc-tag">High potential</span>
+            <span class="uc-tag revenue">High revenue</span>
+            <span class="uc-tag arm">Robotic arm</span>
+          </div>
+          <ol>
+            <li><strong>Carton / case packing</strong> on frozen/prepared lines.
+              <span class="why">Why: 37 plants = large multi-site revenue; SKU variety favors flexible arm cells.</span></li>
+            <li><strong>Palletizing</strong> of finished cases.
+              <span class="why">Why: standard high-ROI arm application at end of line.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>YouTube / video resources</h2>
+      <div class="links">
+        <a href="https://www.youtube.com/watch?v=sOdWATSvRlc" target="_blank" rel="noopener"><span class="kind">YouTube</span>RoboBatcher poultry tray packing (industry process analog)<span class="url">https://www.youtube.com/watch?v=sOdWATSvRlc</span></a>
+        <a href="https://jbtmarel.com/en/customer-stories/bell-evans-plant-of-the-year/" target="_blank" rel="noopener"><span class="kind">US poultry plant story</span>Bell &amp; Evans PA plant robotics example<span class="url">jbtmarel.com</span></a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Websites</h2>
+      <div class="links">
+        <a href="https://www.tysonfoods.com" target="_blank" rel="noopener"><span class="kind">Company</span>Tyson Foods<span class="url">https://www.tysonfoods.com</span></a>
+        <a href="https://ir.tyson.com" target="_blank" rel="noopener"><span class="kind">Investors</span>Tyson Investor Relations<span class="url">https://ir.tyson.com</span></a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Contacts (official)</h2>
+      <div class="contact-grid">
+        <div>
+          <strong>Headquarters</strong>
+          2200 W. Don Tyson Pkwy<br />
+          Springdale, AR 72762<br />
+          Phone: (479) 290-4000
+        </div>
+        <div>
+          <strong>Investor Relations</strong>
+          Email: ir@tyson.com<br />
+          Phone: 1-800-643-3410 ext. 4524
+        </div>
+        <div>
+          <strong>Investor contact (press release)</strong>
+          Sean Cornett · 479-466-0401
+        </div>
+        <div>
+          <strong>Media contact (press release)</strong>
+          Laura Burns · 479-713-9890
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">Sources: Tyson FY2024 results release; Tyson FY2024 10-K; Tyson Facts page.</div>
+  </div>
+</body>
+</html>
