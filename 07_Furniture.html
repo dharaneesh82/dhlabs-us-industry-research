@@ -3,84 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Furniture — DHLabs US Research</title>
+  <title>Furniture Companies — DHLabs</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="wrap">
     <nav><a href="index.html">← All industries</a></nav>
-    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">NAICS 337</span></p>
-    <h1>Furniture Manufacturing</h1>
-    <p class="subtitle">This industry makes household furniture, office furniture, cabinets, mattresses, and fixtures in US plants.</p>
+    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Furniture</span></p>
+    <h1>Furniture Companies</h1>
+    <p class="subtitle">Click a company card for US plants, wood/upholstery process, revenue, and high-potential robotic-arm use cases.</p>
 
     <div class="hero-stats">
-      <div class="stat">
-        <div class="label">US factory shipments</div>
-        <div class="value">$89B</div>
-        <div class="note">2022 · NAICS 337</div>
-      </div>
-      <div class="stat">
-        <div class="label">2024 shipments</div>
-        <div class="value">$85B</div>
-        <div class="note">Slightly softer vs 2022 peak</div>
-      </div>
-      <div class="stat">
-        <div class="label">Scale vs top targets</div>
-        <div class="value">Smaller</div>
-        <div class="note">Still sizable, but below F&amp;B / auto / metal</div>
-      </div>
+      <div class="stat"><div class="label">US furniture shipments</div><div class="value">$89B</div><div class="note">2022 · ~$85B in 2024</div></div>
+      <div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">Residential + office furniture</div></div>
+      <div class="stat"><div class="label">Best DHLabs angle</div><div class="value">Pack / tend</div><div class="note">Machine tend · case pack · palletize</div></div>
     </div>
 
-    <div class="card">
-      <h2>What this industry actually does</h2>
-      <p>US factories cut wood/metal, build frames, upholster seats/sofas, finish surfaces, and package furniture for homes, offices, hotels, and institutions.</p>
+    <div class="company-grid">
+      <a class="company-card" href="companies/ashley.html">
+        <div class="top"><h3>1. Ashley Furniture Industries</h3><div class="income">$6.85B*</div></div>
+        <div class="meta">2024 sales est. (excludes retail) · Arcadia, WI<br/>Largest US furniture manufacturer (FDMC 300)</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
+      <a class="company-card" href="companies/millerknoll.html">
+        <div class="top"><h3>2. MillerKnoll</h3><div class="income">$3.63B</div></div>
+        <div class="meta">FY2024 net sales · Zeeland, MI HQ<br/>Herman Miller + Knoll office / contract furniture</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
+      <a class="company-card" href="companies/steelcase.html">
+        <div class="top"><h3>3. Steelcase</h3><div class="income">$3.16B</div></div>
+        <div class="meta">FY2024 revenue · Grand Rapids, MI HQ<br/>Office furniture · US manufacturing network</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
+      <a class="company-card" href="companies/la-z-boy.html">
+        <div class="top"><h3>4. La-Z-Boy</h3><div class="income">$2.05B</div></div>
+        <div class="meta">FY2024 consolidated sales · Monroe, MI HQ<br/>Recliners / upholstery · US manufacturing plants</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
     </div>
-
-    <div class="card">
-      <h2>How a typical plant operates</h2>
-      <div class="flow">
-        <div class="step">1. Cut<span>CNC / saw</span></div>
-        <div class="step">2. Frame<span>Build structure</span></div>
-        <div class="step">3. Upholster<span>Foam &amp; fabric</span></div>
-        <div class="step">4. Finish<span>Paint / stain</span></div>
-        <div class="step">5. Pack<span>Wrap &amp; ship</span></div>
-      </div>
-      <p>Upholstery is still very human/craft heavy. Packaging and metal welding are more robot-friendly.</p>
-    </div>
-
-    <div class="card">
-      <h2>Large US companies</h2>
-      <div class="company">
-        <div><strong>Bassett Furniture</strong></div>
-        <div class="rev">US upholstery manufacturer</div>
-        <div class="desc">Website: <a href="https://www.bassettfurniture.com">bassettfurniture.com</a></div>
-      </div>
-      <div class="company">
-        <div><strong>La-Z-Boy · MillerKnoll · Steelcase · Ashley</strong></div>
-        <div class="rev">Major furniture brands / makers</div>
-        <div class="desc"><a href="https://www.la-z-boy.com">la-z-boy.com</a> · <a href="https://www.millerknoll.com">millerknoll.com</a> · <a href="https://www.steelcase.com">steelcase.com</a></div>
-      </div>
-      <div class="callout">Lower priority for DHLabs first wave because much labor is craft upholstery, and industry size is smaller than food/auto/metal.</div>
-    </div>
-
-    <div class="card">
-      <h2>YouTube links</h2>
-      <div class="links">
-        <a href="https://www.youtube.com/watch?v=I-DGBlCx2oc" target="_blank" rel="noopener"><span class="kind">YouTube</span>Bassett Furniture upholstery factory<span class="url">youtube.com/watch?v=I-DGBlCx2oc</span></a>
-        <a href="https://www.youtube.com/watch?v=O5bKc6WgfVw" target="_blank" rel="noopener"><span class="kind">YouTube</span>Dining chair manufacturing process<span class="url">youtube.com/watch?v=O5bKc6WgfVw</span></a>
-        <a href="https://savoyfurniture.com/plant-tour-video/" target="_blank" rel="noopener"><span class="kind">US plant</span>Savoy Furniture Pennsylvania plant tour<span class="url">savoyfurniture.com</span></a>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Useful websites</h2>
-      <div class="links">
-        <a href="https://fred.stlouisfed.org/data/AIES337RCTUS" target="_blank" rel="noopener"><span class="kind">Data</span>Furniture shipments<span class="url">fred.stlouisfed.org</span></a>
-        <a href="https://www.afmaahome.org" target="_blank" rel="noopener"><span class="kind">Association</span>American Home Furnishings Alliance<span class="url">afmaahome.org</span></a>
-      </div>
-    </div>
-
-    <div class="footer">Coldloop match count: PENDING COLDLOOP DATA</div>
+    <div class="footer">Same card → detail pattern as Food &amp; Beverage. *Ashley from FDMC 300 2024 sales estimate.</div>
   </div>
 </body>
 </html>

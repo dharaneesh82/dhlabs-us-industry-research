@@ -3,104 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pharmaceuticals — DHLabs US Research</title>
+  <title>Pharmaceutical Companies — DHLabs</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="wrap">
     <nav><a href="index.html">← All industries</a></nav>
-    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">NAICS 3254 / Rx market</span></p>
-    <h1>Pharmaceutical Manufacturing</h1>
-    <p class="subtitle">This industry makes medicines — tablets, capsules, injectables, and packaged drugs — under strict US regulation.</p>
+    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Pharmaceuticals</span></p>
+    <h1>Pharmaceutical Companies</h1>
+    <p class="subtitle">Click a company card for US plants, drug packaging process, revenue, and high-potential use cases. Entry is harder (FDA / validation).</p>
 
     <div class="hero-stats">
-      <div class="stat">
-        <div class="label">US prescription drug market</div>
-        <div class="value">$517B</div>
-        <div class="note">2024 reported Rx sales (Hardman &amp; Co)</div>
-      </div>
-      <div class="stat">
-        <div class="label">Brand-name manufacturing</div>
-        <div class="value">$263B</div>
-        <div class="note">IBISWorld 2024 estimate</div>
-      </div>
-      <div class="stat">
-        <div class="label">Entry difficulty</div>
-        <div class="value">Very high</div>
-        <div class="note">FDA / validation heavy</div>
-      </div>
+      <div class="stat"><div class="label">US Rx market</div><div class="value">$517B</div><div class="note">2024 reported Rx sales</div></div>
+      <div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">Highest-revenue US pharma</div></div>
+      <div class="stat"><div class="label">Best DHLabs angle</div><div class="value">Secondary pack</div><div class="note">Case / pallet · not sterile core</div></div>
     </div>
 
-    <div class="card">
-      <h2>What this industry actually does</h2>
-      <p>Pharma plants formulate active ingredients into tablets, capsules, or sterile liquids, then inspect, package, serialize, and release batches only after quality approval.</p>
-    </div>
+    <div class="callout"><strong>Entry note:</strong> Pharma is high revenue but validation-heavy. Prioritize secondary packaging / palletizing outside sterile cores — not replacing validated primary fill lines first.</div>
 
-    <div class="card">
-      <h2>How a typical plant operates</h2>
-      <div class="flow">
-        <div class="step">1. QA release<span>Raw materials</span></div>
-        <div class="step">2. Make dose<span>Blend / fill</span></div>
-        <div class="step">3. Inspect<span>Visual / auto</span></div>
-        <div class="step">4. Pack<span>Blister / bottle</span></div>
-        <div class="step">5. Carton<span>Case &amp; ship</span></div>
-      </div>
+    <div class="company-grid">
+      <a class="company-card" href="companies/jnj.html">
+        <div class="top"><h3>1. Johnson &amp; Johnson</h3><div class="income">$88.8B</div></div>
+        <div class="meta">2024 revenue · Innovative Medicine + MedTech<br/>Broad US manufacturing network</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
+      <a class="company-card" href="companies/merck.html">
+        <div class="top"><h3>2. Merck &amp; Co.</h3><div class="income">$64.2B</div></div>
+        <div class="meta">2024 revenue · Rahway, NJ area HQ<br/>US pharma manufacturing &amp; packaging sites</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
+      <a class="company-card" href="companies/pfizer.html">
+        <div class="top"><h3>3. Pfizer</h3><div class="income">$63.6B</div></div>
+        <div class="meta">2024 revenue · New York HQ<br/>Multiple US manufacturing / packaging sites</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
+      <a class="company-card" href="companies/eli-lilly.html">
+        <div class="top"><h3>4. Eli Lilly</h3><div class="income">$45.0B</div></div>
+        <div class="meta">2024 revenue · Indianapolis, IN HQ<br/>Major US expansion (IN, NC, and more)</div>
+        <div class="cta">Open company → factories, process, contacts</div>
+      </a>
     </div>
-
-    <div class="card">
-      <h2>Large US companies (very high turnover)</h2>
-      <div class="company">
-        <div><strong>AbbVie</strong></div>
-        <div class="rev">~$43B US Rx sales (2024 ranking)</div>
-        <div class="desc">Website: <a href="https://www.abbvie.com">abbvie.com</a></div>
-      </div>
-      <div class="company">
-        <div><strong>Johnson &amp; Johnson</strong></div>
-        <div class="rev">~$34B US Rx sales</div>
-        <div class="desc">Website: <a href="https://www.jnj.com">jnj.com</a></div>
-      </div>
-      <div class="company">
-        <div><strong>Eli Lilly</strong></div>
-        <div class="rev">~$30B US revenue (2024 10-K)</div>
-        <div class="desc">Website: <a href="https://www.lilly.com">lilly.com</a></div>
-      </div>
-      <div class="company">
-        <div><strong>Pfizer · Merck · Bristol Myers Squibb · Amgen</strong></div>
-        <div class="rev">Multi‑billion US sales each</div>
-        <div class="desc"><a href="https://www.pfizer.com">pfizer.com</a> · <a href="https://www.merck.com">merck.com</a> · <a href="https://www.bms.com">bms.com</a> · <a href="https://www.amgen.com">amgen.com</a></div>
-      </div>
-      <div class="callout">Huge money, but hard first market for a new robotics seller because of validation, cleanroom rules, and long sales cycles. Better as a later wave after F&amp;B / metal / plastics wins.</div>
-    </div>
-
-    <div class="card">
-      <h2>Where robots can help</h2>
-      <ul>
-        <li>Secondary packaging / case packing</li>
-        <li>Palletizing in pack halls</li>
-        <li>Selected inspection handling (with partners)</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h2>YouTube links</h2>
-      <div class="links">
-        <a href="https://www.youtube.com/watch?v=R5Q8e0v7Dn8" target="_blank" rel="noopener"><span class="kind">YouTube</span>Sterile ampule fill + pack plant tour<span class="url">youtube.com/watch?v=R5Q8e0v7Dn8</span></a>
-        <a href="https://www.youtube.com/watch?v=OSj8XzlKvsM" target="_blank" rel="noopener"><span class="kind">YouTube</span>AstraZeneca biologics fill/pack<span class="url">youtube.com/watch?v=OSj8XzlKvsM</span></a>
-        <a href="https://www.youtube.com/watch?v=x505BIzibFo" target="_blank" rel="noopener"><span class="kind">YouTube</span>Tablet / capsule manufacturing plant<span class="url">youtube.com/watch?v=x505BIzibFo</span></a>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Useful websites</h2>
-      <div class="links">
-        <a href="https://www.fda.gov" target="_blank" rel="noopener"><span class="kind">Regulator</span>US FDA<span class="url">fda.gov</span></a>
-        <a href="https://www.phrma.org" target="_blank" rel="noopener"><span class="kind">Association</span>PhRMA<span class="url">phrma.org</span></a>
-        <a href="https://www.lilly.com" target="_blank" rel="noopener"><span class="kind">Company</span>Eli Lilly<span class="url">lilly.com</span></a>
-        <a href="https://www.jnj.com" target="_blank" rel="noopener"><span class="kind">Company</span>Johnson &amp; Johnson<span class="url">jnj.com</span></a>
-      </div>
-    </div>
-
-    <div class="footer">Coldloop match count: PENDING COLDLOOP DATA</div>
+    <div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
   </div>
 </body>
 </html>
