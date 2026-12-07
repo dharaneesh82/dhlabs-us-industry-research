@@ -9,41 +9,94 @@
 <body>
   <div class="wrap">
     <nav><a href="index.html">← All industries</a></nav>
-    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Warehousing &amp; Logistics</span></p>
-    <h1>Warehousing &amp; Logistics Companies</h1>
-    <p class="subtitle">Click a company card for warehouse networks, pick/pack process, revenue, and high-potential robotic-arm use cases.</p>
-
-    <div class="hero-stats">
-      <div class="stat"><div class="label">For-hire warehouse revenue</div><div class="value">$67B</div><div class="note">2024 Census · NAICS 493</div></div>
-      <div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">Captive + 3PL warehouse operators</div></div>
-      <div class="stat"><div class="label">Best DHLabs angle</div><div class="value">Pack / palletize</div><div class="note">Fixed arms at pack stations</div></div>
+    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Warehousing</span></p>
+    <h1>Warehousing & Logistics Companies</h1>
+    <p class="subtitle">Pack-station and palletizing arms. Amazon kept for scale; mid 3PLs / cold storage are more sellable.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">For-hire warehouse revenue</div><div class="value">~$67B</div><div class="note">2024 Census NAICS 493</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">5</div><div class="note">4 large network · 1 medium cold</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">Pack / pallet</div><div class="note">Fixed arms at pack walls</div></div></div>
+    
+    <div class="callout">
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
 
-    <div class="callout">Official $67B is mostly for-hire storage. Amazon-scale captive fulfillment is much larger in jobs and automation spend.</div>
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/amazon.html">
+
+      <a class="company-card" href="companies/amazon.html" data-name="Amazon (fulfillment)" data-revenue="140" data-tier="large">
         <div class="top"><h3>1. Amazon (fulfillment)</h3><div class="income">~$140B*</div></div>
-        <div class="meta">2024 est. gross logistics revenue (TT Top 100) · ~255M sq ft · ~411 US warehouses<br/>*3P seller services / fulfillment-related estimate</div>
-        <div class="cta">Open company → warehouses, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag" style="color:#8a4b08">ESTIMATE</span><br/>
+          2024 TT Top 100 logistics est. ~$140B · ~255M sq ft · ~411 warehouses<br/>Pack stations · dock palletize (hard direct sale)
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/gxo.html">
+      <a class="company-card" href="companies/gxo.html" data-name="GXO Logistics" data-revenue="9.8" data-tier="large">
         <div class="top"><h3>2. GXO Logistics</h3><div class="income">$9.8B</div></div>
-        <div class="meta">2024 gross revenue · ~78M sq ft · ~311 warehouses<br/>Largest pure-play contract logistics / warehouse 3PL</div>
-        <div class="cta">Open company → warehouses, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag" style="color:#8a4b08">ESTIMATE</span><br/>
+          2024 TT Top 100 gross revenue ~$9.8B · ~311 warehouses<br/>Contract pack cells · palletizing
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/dhl-supply-chain.html">
-        <div class="top"><h3>3. DHL Supply Chain (NA)</h3><div class="income">~$5.0B</div></div>
-        <div class="meta">2024 est. NA revenue · ~163M sq ft · ~524 warehouses<br/>#2 US dry-storage warehouse footprint</div>
-        <div class="cta">Open company → warehouses, process, contacts</div>
+      <a class="company-card" href="companies/ryder.html" data-name="Ryder System" data-revenue="7.7" data-tier="large">
+        <div class="top"><h3>3. Ryder System</h3><div class="income">~$7.7B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag" style="color:#8a4b08">ESTIMATE</span><br/>
+          2024 TT logistics est. ~$7.7B · ~287 warehouses<br/>Pack · palletize for dedicated accounts
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/ryder.html">
-        <div class="top"><h3>4. Ryder System</h3><div class="income">~$7.7B</div></div>
-        <div class="meta">2024 est. logistics revenue · ~101M sq ft · ~287 warehouses<br/>Dedicated fleet + warehouse / 3PL</div>
-        <div class="cta">Open company → warehouses, process, contacts</div>
+      <a class="company-card" href="companies/dhl-supply-chain.html" data-name="DHL Supply Chain (NA)" data-revenue="5.0" data-tier="large">
+        <div class="top"><h3>4. DHL Supply Chain (NA)</h3><div class="income">~$5.0B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag" style="color:#8a4b08">ESTIMATE</span><br/>
+          2024 TT est. ~$5.0B · ~524 warehouses · ~163M sq ft<br/>Pack · depalletize · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/americold.html" data-name="Americold" data-revenue="2.605" data-tier="medium">
+        <div class="top"><h3>5. Americold</h3><div class="income">$2.60B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $2.605B (filings) · temperature-controlled warehousing<br/>Cold palletizing / case handling — strong arm ROI
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-    <div class="footer">Same card → detail pattern as Food &amp; Beverage. Sources: Transport Topics Top 100 Logistics / dry storage 2024.</div>
+    <div class="footer">*Amazon figure is Transport Topics logistics estimate, not Amazon total company revenue.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

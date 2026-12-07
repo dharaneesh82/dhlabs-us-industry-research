@@ -11,37 +11,110 @@
     <nav><a href="index.html">← All industries</a></nav>
     <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Electronics</span></p>
     <h1>Electronics Companies</h1>
-    <p class="subtitle">Click a company card for factories, board/chip process, revenue, websites, and high-potential robotic-arm use cases.</p>
-
-    <div class="hero-stats">
-      <div class="stat"><div class="label">US electronics shipments</div><div class="value">$385B</div><div class="note">2024 · ~$352B in 2022</div></div>
-      <div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">Chip maker + EMS + components</div></div>
-      <div class="stat"><div class="label">Best DHLabs angle</div><div class="value">EMS packing</div><div class="note">PCB handling · machine tend · pack</div></div>
+    <p class="subtitle">EMS and component makers — better robotics entry than mega fabs. Filter for medium EMS first.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">US electronics shipments</div><div class="value">~$385B</div><div class="note">2024 scale · industry</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">7</div><div class="note">4 large · 3 medium EMS</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">EMS</div><div class="note">Board tend · box build pack</div></div></div>
+    
+    <div class="callout">
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
+
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/intel.html">
+
+      <a class="company-card" href="companies/intel.html" data-name="Intel" data-revenue="53.1" data-tier="large">
         <div class="top"><h3>1. Intel</h3><div class="income">$53.1B</div></div>
-        <div class="meta">2024 revenue · Santa Clara, CA HQ<br/>US fabs: Oregon, Arizona, New Mexico, Ohio (expanding)</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $53.101B · US fabs OR/AZ/NM/OH<br/>Peripheral handling / supplier packing (not lithography)
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/jabil.html">
+      <a class="company-card" href="companies/jabil.html" data-name="Jabil" data-revenue="28.9" data-tier="large">
         <div class="top"><h3>2. Jabil</h3><div class="income">$28.9B</div></div>
-        <div class="meta">FY2024 net revenue · St. Petersburg, FL HQ<br/>Major EMS: PCB assembly, box build, packaging</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 net revenue $28.9B · St. Petersburg, FL<br/>PCB tend · box build · EOL pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/flex.html">
+      <a class="company-card" href="companies/flex.html" data-name="Flex" data-revenue="26.4" data-tier="large">
         <div class="top"><h3>3. Flex</h3><div class="income">$26.4B</div></div>
-        <div class="meta">FY2024 continuing ops sales · Austin, TX HQ<br/>EMS / design-to-manufacture · US + global plants</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 continuing ops $26.4B · Austin, TX<br/>Machine tend · kitting · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/te-connectivity.html">
+      <a class="company-card" href="companies/te-connectivity.html" data-name="TE Connectivity" data-revenue="15.8" data-tier="large">
         <div class="top"><h3>4. TE Connectivity</h3><div class="income">$15.8B</div></div>
-        <div class="meta">FY2024 net sales · connectors &amp; sensors<br/>Major US manufacturing footprint for components</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 net sales $15.845B · connectors/sensors<br/>Mold/press tend · tray pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/sanmina.html" data-name="Sanmina" data-revenue="7.568" data-tier="medium">
+        <div class="top"><h3>5. Sanmina</h3><div class="income">$7.57B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 net sales $7.568B (Sanmina release) · San Jose EMS<br/>High-mix SMT tend · final pack — strong mid EMS target
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/plexus.html" data-name="Plexus" data-revenue="4.078" data-tier="medium">
+        <div class="top"><h3>6. Plexus</h3><div class="income">$4.08B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 revenue $4.078B (filings) · Neenah, WI EMS<br/>Complex/low-volume board tend · pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/benchmark.html" data-name="Benchmark Electronics" data-revenue="2.761" data-tier="medium">
+        <div class="top"><h3>7. Benchmark Electronics</h3><div class="income">$2.76B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $2.761B (filings) · EMS<br/>Machine tend · box-build packing
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-    <div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+    <div class="footer">Medium EMS (Sanmina / Plexus / Benchmark) are higher-probability DHLabs outreach than Intel fabs.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

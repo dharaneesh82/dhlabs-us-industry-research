@@ -1,0 +1,2717 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DHLabs US Industry Research — Full Shareable Report</title>
+<style>
+:root {
+  --ink: #122033;
+  --muted: #5b6b7c;
+  --line: #d9e2ec;
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --accent: #0b6e4f;
+  --accent-soft: #e6f4ef;
+  --warn: #8a4b08;
+  --warn-soft: #fff4e5;
+  --blue: #1f4e79;
+  --blue-soft: #e8f1fb;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
+}
+.wrap { max-width: 920px; margin: 0 auto; padding: 28px 20px 80px; }
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+.badge {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--blue-soft);
+  color: var(--blue);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+h1 {
+  font-size: 42px;
+  line-height: 1.15;
+  margin: 14px 0 8px;
+}
+.subtitle {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 24px 0 28px;
+}
+.stat {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 16px;
+}
+.stat .label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.stat .value {
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 6px;
+  color: var(--accent);
+}
+.stat .note {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 22px 8px;
+  margin: 18px 0;
+}
+h2 {
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+h3 {
+  font-size: 18px;
+  margin: 18px 0 8px;
+}
+p, li { font-size: 17px; }
+ul { padding-left: 20px; }
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.step {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.step span {
+  display: block;
+  font-weight: 400;
+  color: var(--ink);
+  margin-top: 4px;
+}
+.company {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.company strong { font-size: 16px; }
+.company .rev { color: var(--accent); font-weight: 700; }
+.company .desc { color: var(--muted); font-size: 13px; grid-column: 1 / -1; }
+.links a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 10px 0;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.links a:hover { border-color: var(--accent); }
+.links a .kind {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 4px;
+}
+.links a .url {
+  display: block;
+  color: var(--accent);
+  font-size: 13px;
+  word-break: break-all;
+  margin-top: 4px;
+}
+.callout {
+  background: var(--warn-soft);
+  border-left: 4px solid var(--warn);
+  border-radius: 0 12px 12px 0;
+  padding: 14px 16px;
+  margin: 16px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+.diagram {
+  width: 100%;
+  background: #edf3f8;
+  border-radius: 14px;
+  padding: 16px;
+  margin: 12px 0 18px;
+}
+.footer {
+  margin-top: 36px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+}
+.company-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 18px;
+}
+.company-card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 22px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.company-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px rgba(18, 32, 51, 0.08);
+}
+.company-card .top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.company-card h3 {
+  margin: 0;
+  font-size: 22px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.company-card .income {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.company-card .meta {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 8px;
+}
+.company-card .cta {
+  margin-top: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.factory-box {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 12px 0;
+  background: #fbfcfe;
+}
+.factory-box h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+.factory-box .loc {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.usecase-block {
+  margin-top: 14px;
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  background: var(--accent-soft);
+  border: 1px solid #b7e0d0;
+}
+.usecase-block.high {
+  background: #fff7e8;
+  border: 1px solid #f0c98a;
+}
+.usecase-block .uc-label {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.usecase-block .uc-label strong {
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--warn);
+}
+.uc-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #8a4b08;
+  color: #fff;
+}
+.uc-tag.revenue {
+  background: var(--accent);
+}
+.uc-tag.arm {
+  background: var(--blue);
+}
+.usecase-block ol,
+.usecase-block ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.usecase-block li {
+  margin: 6px 0;
+  color: var(--ink);
+}
+.usecase-block li .why {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+.contact-grid div {
+  background: #fbfcfe;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+}
+.contact-grid strong {
+  display: block;
+  margin-bottom: 6px;
+}
+@media (max-width: 700px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .company-card .top { flex-direction: column; }
+}
+@media (max-width: 700px) {
+  h1 { font-size: 32px; }
+  .hero-stats { grid-template-columns: 1fr; }
+  .company { grid-template-columns: 1fr; }
+}
+
+
+    .share-banner {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #122033;
+      color: #fff;
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .share-banner a { color: #9fe3c8; text-decoration: none; font-size: 13px; margin-right: 10px; }
+    .share-banner strong { font-size: 14px; }
+    .share-toc {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin: 24px auto;
+      max-width: 920px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .share-toc h2 { margin-top: 0; font-family: Georgia, serif; }
+    .share-toc ul { columns: 2; gap: 24px; padding-left: 18px; }
+    .share-toc li { margin: 6px 0; break-inside: avoid; }
+    .share-toc a { color: var(--accent); text-decoration: none; }
+    .share-section {
+      max-width: 920px;
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      scroll-margin-top: 64px;
+    }
+    .share-section > .wrap { max-width: none; padding: 0; }
+    .share-divider {
+      border: none;
+      border-top: 2px solid var(--line);
+      margin: 48px auto;
+      max-width: 920px;
+    }
+    @media (max-width: 700px) {
+      .share-toc ul { columns: 1; }
+    }
+    @media print {
+      .share-banner { position: static; }
+      .share-section { page-break-after: always; }
+    }
+    
+</style>
+</head><body>
+<div class="share-banner"><strong>DHLabs · Full report (single file)</strong><span>
+<a href="#index">Home</a>
+<a href="#food">Food & Beverage</a>
+<a href="#auto">Automotive</a>
+<a href="#metal">Metal / CNC</a>
+<a href="#electronics">Electronics</a>
+<a href="#warehousing">Warehousing & Logistics</a>
+<a href="#plastics">Plastics & Rubber</a>
+<a href="#furniture">Furniture</a>
+<a href="#pharma">Pharmaceuticals</a>
+</span></div>
+<div class="share-toc" id="toc">
+<h2>Contents — click any link to jump</h2>
+<ul>
+<li><a href="#index">Home — All industries</a></li>
+<li><a href="#food">Food & Beverage companies</a></li>
+<li><a href="#auto">Automotive companies</a></li>
+<li><a href="#metal">Metal / CNC companies</a></li>
+<li><a href="#electronics">Electronics</a></li>
+<li><a href="#warehousing">Warehousing & Logistics</a></li>
+<li><a href="#plastics">Plastics & Rubber companies</a></li>
+<li><a href="#furniture">Furniture</a></li>
+<li><a href="#pharma">Pharmaceuticals</a></li>
+<li><a href="#pepsico">PepsiCo / Frito-Lay</a></li>
+<li><a href="#tyson">Tyson Foods</a></li>
+<li><a href="#jbs">JBS USA</a></li>
+<li><a href="#kraft">Kraft Heinz</a></li>
+<li><a href="#generalmills">General Mills</a></li>
+<li><a href="#coke">Coca-Cola Consolidated</a></li>
+<li><a href="#gm">General Motors</a></li>
+<li><a href="#ford">Ford</a></li>
+<li><a href="#tesla">Tesla</a></li>
+<li><a href="#magna">Magna</a></li>
+<li><a href="#pcc">Precision Castparts</a></li>
+<li><a href="#ryerson">Ryerson</a></li>
+<li><a href="#oneal">O'Neal Industries</a></li>
+<li><a href="#berry">Berry Global</a></li>
+<li><a href="#goodyear">Goodyear</a></li>
+</ul>
+<p style='font-size:13px;color:#5b6b7c;margin:12px 0 0'>External YouTube / company website links still open on the internet. Internal navigation stays inside this one file.</p>
+</div>
+<hr class="share-divider" />
+<section class="share-section" id="index">
+<!-- Home — All industries -->
+<div class="wrap">
+<span class="badge">United States only</span>
+<h1>DHLabs Robotics Target Industries</h1>
+<p class="subtitle">Clear research for high-revenue US manufacturing. Open any industry below.</p>
+<div class="callout">
+<strong>Focus:</strong> Very large US industries and large companies with high turnover.
+      We are not chasing tiny shops as the main strategy.
+    </div>
+<div class="card">
+<h2>Top 3 to sell first</h2>
+<ol>
+<li><strong>Food &amp; Beverage</strong> — about <strong>$1.16 trillion</strong> factory shipments combined. Huge plants still need packing robots.</li>
+<li><strong>Automotive</strong> — about <strong>$425–825 billion</strong> depending on definition. Sell to large suppliers and plants, not only OEMs.</li>
+<li><strong>Metal Fabrication / CNC</strong> — about <strong>$466 billion</strong> fabricated metal + <strong>$46 billion</strong> machine shops. Strong robot fit.</li>
+</ol>
+</div>
+<div class="card">
+<h2>All industries by US factory size</h2>
+<div class="links">
+<a href="#food">
+<span class="kind">1 · Highest priority</span>
+<strong>Food &amp; Beverage Manufacturing</strong><br/>
+          Food ~$1.04T + Beverage ~$124B<br/>
+          Now includes company cards → factory process pages
+          <span class="url">Open company list →</span>
+</a>
+<a href="#auto">
+<span class="kind">2 · High priority</span>
+<strong>Automotive Manufacturing</strong><br/>
+          Motor vehicles ~$425B (2024 Census shipments)<br/>
+          Company cards → GM, Ford, Tesla, Magna
+          <span class="url">Open company list →</span>
+</a>
+<a href="#metal">
+<span class="kind">3 · High priority</span>
+<strong>Metal Fabrication &amp; CNC</strong><br/>
+          Fabricated metal ~$466B · Machine shops ~$46B<br/>
+          Company cards → PCC, Ryerson, O’Neal
+          <span class="url">Open company list →</span>
+</a>
+<a href="#electronics">
+<span class="kind">4</span>
+<strong>Electronics Manufacturing</strong><br/>
+          ~$352B (2022) · ~$385B (2024)
+          <span class="url">Open report →</span>
+</a>
+<a href="#warehousing">
+<span class="kind">5</span>
+<strong>Warehousing &amp; Logistics</strong><br/>
+          For-hire storage ~$67B · huge captive networks (Amazon etc.)
+          <span class="url">Open report →</span>
+</a>
+<a href="#plastics">
+<span class="kind">6</span>
+<strong>Plastics &amp; Rubber</strong><br/>
+          ~$303B (2022)<br/>
+          Company cards → Berry Global, Goodyear
+          <span class="url">Open company list →</span>
+</a>
+<a href="#furniture">
+<span class="kind">7</span>
+<strong>Furniture Manufacturing</strong><br/>
+          ~$89B (2022)
+          <span class="url">Open report →</span>
+</a>
+<a href="#pharma">
+<span class="kind">8 · Large but hard entry</span>
+<strong>Pharmaceuticals</strong><br/>
+          US Rx market ~$517B (2024) · regulated
+          <span class="url">Open report →</span>
+</a>
+</div>
+</div>
+<div class="footer">
+      Sources mainly: U.S. Census Bureau Economic Census / AIES via FRED.
+      Company sales from public reports and trade rankings.
+      Coldloop company counts: PENDING.
+    </div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="food">
+<!-- Food & Beverage companies -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Food &amp; Beverage</span></p>
+<h1>Food &amp; Beverage Companies</h1>
+<p class="subtitle">Click a company card to open factories, process steps, revenue, websites, YouTube, and contacts.</p>
+<div class="hero-stats">
+<div class="stat">
+<div class="label">US food industry</div>
+<div class="value">$1.04T</div>
+<div class="note">Factory shipments 2022</div>
+</div>
+<div class="stat">
+<div class="label">US beverage industry</div>
+<div class="value">$124B</div>
+<div class="note">Factory shipments 2022</div>
+</div>
+<div class="stat">
+<div class="label">Companies below</div>
+<div class="value">6 large</div>
+<div class="note">High-turnover US targets</div>
+</div>
+</div>
+<div class="callout">
+      These are large US companies with real factories. Open each card to see the <strong>exact process</strong> inside their plants — that is what we use to build robotics use cases.
+    </div>
+<div class="company-grid">
+<a class="company-card" href="#pepsico">
+<div class="top">
+<h3>1. PepsiCo / Frito-Lay</h3>
+<div class="income">$91.9B</div>
+</div>
+<div class="meta">Total PepsiCo net revenue 2024 · Frito-Lay North America $24.8B · Pepsi beverages North America $27.8B<br/>Snacks + beverages · Many US chip/beverage plants</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#tyson">
+<div class="top">
+<h3>2. Tyson Foods</h3>
+<div class="income">$53.3B</div>
+</div>
+<div class="meta">Fiscal 2024 sales · Beef $20.5B · Chicken $16.4B · Prepared Foods $9.9B<br/>Meat &amp; poultry processing across the US</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#jbs">
+<div class="top">
+<h3>3. JBS USA</h3>
+<div class="income">Very large</div>
+</div>
+<div class="meta">#1 US beef · #2 pork · #2 poultry (Pilgrim’s) · HQ Greeley, CO<br/>Major protein plants nationwide</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#kraft">
+<div class="top">
+<h3>4. Kraft Heinz</h3>
+<div class="income">$25.8B</div>
+</div>
+<div class="meta">2024 net sales · North America $19.5B · ~30 US manufacturing plants<br/>Ketchup, sauces, packaged foods</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#generalmills">
+<div class="top">
+<h3>5. General Mills</h3>
+<div class="income">$19.9B</div>
+</div>
+<div class="meta">Fiscal 2024 net sales · 26 US production plants<br/>Cereal, snacks, baking, pet food, foodservice</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#coke">
+<div class="top">
+<h3>6. Coca-Cola Consolidated</h3>
+<div class="income">$6.9B</div>
+</div>
+<div class="meta">2024 net sales · Largest US Coca-Cola bottler · 11 manufacturing plants<br/>Bottle/can filling, pack, distribute</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+</div>
+<div class="footer">
+      Revenue figures from company filings / official releases.<br/>
+      Coldloop match counts: PENDING COLDLOOP DATA
+    </div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="auto">
+<!-- Automotive companies -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Automotive</span></p>
+<h1>Automotive Companies</h1>
+<p class="subtitle">Click a company card to open factories, process steps, revenue, websites, YouTube, and contacts — same format as Food &amp; Beverage.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">US motor vehicle shipments</div><div class="value">$425B</div><div class="note">2024 Census AIES</div></div>
+<div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">OEMs + major supplier</div></div>
+<div class="stat"><div class="label">Best DHLabs angle</div><div class="value">Suppliers</div><div class="note">OEM body shops already robot-heavy</div></div>
+</div>
+<div class="company-grid">
+<a class="company-card" href="#gm">
+<div class="top"><h3>1. General Motors</h3><div class="income">$187.4B</div></div>
+<div class="meta">2024 total revenue · Automotive $171.6B<br/>50+ US assembly/parts facilities · Detroit HQ</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#ford">
+<div class="top"><h3>2. Ford Motor Company</h3><div class="income">$185.0B</div></div>
+<div class="meta">2024 total revenue · US revenue $125.0B<br/>Dearborn Truck, Kentucky Truck, Flat Rock, Kansas City…</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#tesla">
+<div class="top"><h3>3. Tesla</h3><div class="income">$97.7B</div></div>
+<div class="meta">2024 total revenue · Automotive $77.1B<br/>Fremont CA · Gigafactory Texas · Nevada · New York</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#magna">
+<div class="top"><h3>4. Magna International (US ops)</h3><div class="income">$10.9B US</div></div>
+<div class="meta">2024 US sales · Global sales $42.8B · 57 US plants<br/>Tier-1 supplier: seating, body, chassis, exteriors</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+</div>
+<div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="metal">
+<!-- Metal / CNC companies -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Metal / CNC</span></p>
+<h1>Metal Fabrication &amp; CNC Companies</h1>
+<p class="subtitle">Click a company card for factories, cutting/machining/welding process, revenue, websites, and contacts.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">US fabricated metal</div><div class="value">$466B</div><div class="note">2022 shipments</div></div>
+<div class="stat"><div class="label">US machine shops</div><div class="value">$46B</div><div class="note">2024 shipments</div></div>
+<div class="stat"><div class="label">Companies below</div><div class="value">3 large</div><div class="note">High-turnover fabricators</div></div>
+</div>
+<div class="company-grid">
+<a class="company-card" href="#pcc">
+<div class="top"><h3>1. Precision Castparts (Berkshire)</h3><div class="income">$10.4B</div></div>
+<div class="meta">FY2024 revenue · Aerospace/defense metal components<br/>Castings, forgings, machining · HQ Lake Oswego, OR</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#ryerson">
+<div class="top"><h3>2. Ryerson Holding</h3><div class="income">$4.6B+</div></div>
+<div class="meta">2024 revenue ~$4.6B (Metal Center News) · Chicago HQ<br/>Metal processing: cut, laser, weld, machine support</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#oneal">
+<div class="top"><h3>3. O’Neal Industries / OMS</h3><div class="income">$3.4B</div></div>
+<div class="meta">2024/2025 revenue · Birmingham, AL<br/>Laser/plasma cut, form, weld, CNC machine · 10 OMS plants</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+</div>
+<div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="electronics">
+<!-- Electronics -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">NAICS 334</span></p>
+<h1>Electronics Manufacturing</h1>
+<p class="subtitle">This industry makes semiconductors, circuit boards, instruments, computers, and electronic components in the US.</p>
+<div class="hero-stats">
+<div class="stat">
+<div class="label">US shipments 2022</div>
+<div class="value">$352B</div>
+<div class="note">Economic Census / AIES</div>
+</div>
+<div class="stat">
+<div class="label">US shipments 2024</div>
+<div class="value">$385B</div>
+<div class="note">Growing</div>
+</div>
+<div class="stat">
+<div class="label">Biggest slices</div>
+<div class="value">Instruments + chips</div>
+<div class="note">~$169B instruments · ~$116B semiconductors/components (2022)</div>
+</div>
+</div>
+<div class="card">
+<h2>What this industry actually does</h2>
+<p>US plants manufacture semiconductors and electronic components, medical/industrial instruments, communications gear, and assemble printed circuit boards (PCBAs). Contract manufacturers (EMS) build boards and full products for big brands.</p>
+</div>
+<div class="card">
+<h2>How a typical electronics line operates</h2>
+<div class="flow">
+<div class="step">1. Board in<span>Bare PCB</span></div>
+<div class="step">2. Paste<span>Print solder</span></div>
+<div class="step">3. Place<span>SMT pick &amp; place</span></div>
+<div class="step">4. Reflow<span>Melt solder</span></div>
+<div class="step">5. Inspect<span>AOI / X-ray</span></div>
+<div class="step">6. Assemble<span>Box build &amp; pack</span></div>
+</div>
+<p>High-speed SMT placement is already done by specialty machines. Humans often remain in odd-form parts, final assembly, testing, and packing.</p>
+</div>
+<div class="card">
+<h2>Large US / US-operating companies</h2>
+<div class="company">
+<div><strong>Intel, Texas Instruments, Analog Devices, etc.</strong></div>
+<div class="rev">Semiconductor / component leaders</div>
+<div class="desc"><a href="https://www.intel.com">intel.com</a> · <a href="https://www.ti.com">ti.com</a> · <a href="https://www.analog.com">analog.com</a></div>
+</div>
+<div class="company">
+<div><strong>EMS / contract manufacturers</strong></div>
+<div class="rev">High-volume board &amp; box build</div>
+<div class="desc">Look for large US EMS plants for assembly/pack robotics.</div>
+</div>
+<div class="callout">Best DHLabs angle: final assembly, screw fastening, odd-form handling, and packaging — not competing with SMT machine OEMs.</div>
+</div>
+<div class="card">
+<h2>YouTube links</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=mzhLiR8B39M" rel="noopener" target="_blank"><span class="kind">YouTube</span>High precision SMT line<span class="url">youtube.com/watch?v=mzhLiR8B39M</span></a>
+<a href="https://www.youtube.com/watch?v=SF5Y2JovNPQ" rel="noopener" target="_blank"><span class="kind">YouTube</span>Smartphone / mainboard SMT factory tour<span class="url">youtube.com/watch?v=SF5Y2JovNPQ</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Useful websites</h2>
+<div class="links">
+<a href="https://fred.stlouisfed.org/series/AIES334RCTUS" rel="noopener" target="_blank"><span class="kind">Data</span>Computer &amp; electronic product shipments<span class="url">fred.stlouisfed.org</span></a>
+<a href="https://www.ipc.org" rel="noopener" target="_blank"><span class="kind">Association</span>IPC electronics standards<span class="url">ipc.org</span></a>
+<a href="https://www.intel.com" rel="noopener" target="_blank"><span class="kind">Company</span>Intel<span class="url">intel.com</span></a>
+</div>
+</div>
+<div class="footer">Coldloop match count: PENDING COLDLOOP DATA</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="warehousing">
+<!-- Warehousing & Logistics -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">NAICS 493</span></p>
+<h1>Warehousing &amp; Logistics</h1>
+<p class="subtitle">This industry stores, picks, packs, and ships goods for retailers, manufacturers, and e-commerce.</p>
+<div class="hero-stats">
+<div class="stat">
+<div class="label">For-hire warehouse revenue</div>
+<div class="value">$67B</div>
+<div class="note">2024 Census AIES · NAICS 493</div>
+</div>
+<div class="stat">
+<div class="label">Warehouse jobs</div>
+<div class="value">~1.6M</div>
+<div class="note">Includes captive DCs (Amazon etc.)</div>
+</div>
+<div class="stat">
+<div class="label">True activity scale</div>
+<div class="value">Much larger</div>
+<div class="note">In-house Amazon/Walmart DCs not fully in $67B</div>
+</div>
+</div>
+<div class="card">
+<h2>What this industry actually does</h2>
+<p>Warehouses receive trucks of goods, store them, pick customer orders, pack boxes, sort parcels, and load outbound trucks. Giant operators include Amazon, Walmart, Target, and 3PL companies (DHL, XPO, Ryder, etc.).</p>
+<div class="callout">Important: The official ~$67B figure is mostly <em>for-hire</em> storage revenue. Amazon-scale captive fulfillment is bigger in jobs and automation spend, but counted inside retail, not that $67B line.</div>
+</div>
+<div class="card">
+<h2>How a fulfillment center operates</h2>
+<div class="flow">
+<div class="step">1. Receive<span>Unload &amp; scan</span></div>
+<div class="step">2. Stow<span>Put on shelves</span></div>
+<div class="step">3. Pick<span>Get order items</span></div>
+<div class="step">4. Pack<span>Box &amp; label</span></div>
+<div class="step">5. Ship<span>Sort &amp; load</span></div>
+</div>
+</div>
+<div class="card">
+<h2>Large US companies</h2>
+<div class="company">
+<div><strong>Amazon</strong></div>
+<div class="rev">Largest US fulfillment network</div>
+<div class="desc">Website: <a href="https://www.amazon.com">amazon.com</a> · robotics: <a href="https://www.amazon.science">amazon.science</a></div>
+</div>
+<div class="company">
+<div><strong>Walmart / Target / large 3PLs</strong></div>
+<div class="rev">Massive DC networks</div>
+<div class="desc"><a href="https://www.walmart.com">walmart.com</a> · <a href="https://corporate.target.com">corporate.target.com</a></div>
+</div>
+<div class="callout">For DHLabs, mid-to-large manufacturer shipping docks and 3PL palletizing cells are more realistic than trying to displace Amazon’s own robot program.</div>
+</div>
+<div class="card">
+<h2>Where robots can help</h2>
+<ul>
+<li>Case palletizing / depalletizing</li>
+<li>Parcel induction</li>
+<li>Selected pack-station automation</li>
+</ul>
+</div>
+<div class="card">
+<h2>YouTube links</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=e3QgE4Vs5Cs" rel="noopener" target="_blank"><span class="kind">YouTube</span>Amazon fulfillment center tour<span class="url">youtube.com/watch?v=e3QgE4Vs5Cs</span></a>
+<a href="https://www.youtube.com/watch?v=wC4vITSVXoA" rel="noopener" target="_blank"><span class="kind">YouTube</span>Amazon Coppell FC walkthrough<span class="url">youtube.com/watch?v=wC4vITSVXoA</span></a>
+<a href="https://www.youtube.com/watch?v=7SvTdW4OLUQ" rel="noopener" target="_blank"><span class="kind">YouTube</span>Amazon robot lineup<span class="url">youtube.com/watch?v=7SvTdW4OLUQ</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Useful websites</h2>
+<div class="links">
+<a href="https://fred.stlouisfed.org/series/AIES493RCT00US" rel="noopener" target="_blank"><span class="kind">Data</span>Warehousing revenue<span class="url">fred.stlouisfed.org</span></a>
+<a href="https://www.mhi.org" rel="noopener" target="_blank"><span class="kind">Association</span>MHI material handling<span class="url">mhi.org</span></a>
+<a href="https://www.amazon.com" rel="noopener" target="_blank"><span class="kind">Company</span>Amazon<span class="url">amazon.com</span></a>
+</div>
+</div>
+<div class="footer">Coldloop match count: PENDING COLDLOOP DATA</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="plastics">
+<!-- Plastics & Rubber companies -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Plastics &amp; Rubber</span></p>
+<h1>Plastics &amp; Rubber Companies</h1>
+<p class="subtitle">Click a company card for molding plants, process steps, revenue, websites, and contacts.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">US plastics &amp; rubber</div><div class="value">$303B</div><div class="note">2022 shipments</div></div>
+<div class="stat"><div class="label">Companies below</div><div class="value">2 large</div><div class="note">Packaging + tires</div></div>
+<div class="stat"><div class="label">Best robot fit</div><div class="value">Mold tending</div><div class="note">Unload · trim · pack</div></div>
+</div>
+<div class="company-grid">
+<a class="company-card" href="#berry">
+<div class="top"><h3>1. Berry Global</h3><div class="income">$12.3B</div></div>
+<div class="meta">FY2024 net sales · Evansville, IN HQ<br/>Injection molded packaging plants across many US states</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+<a class="company-card" href="#goodyear">
+<div class="top"><h3>2. Goodyear Tire &amp; Rubber</h3><div class="income">Large tire OEM</div></div>
+<div class="meta">Akron, OH HQ · Major US tire manufacturing<br/>Rubber mixing → build → cure → finish → ship</div>
+<div class="cta">Open company → factories, process, contacts</div>
+</a>
+</div>
+<div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="furniture">
+<!-- Furniture -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">NAICS 337</span></p>
+<h1>Furniture Manufacturing</h1>
+<p class="subtitle">This industry makes household furniture, office furniture, cabinets, mattresses, and fixtures in US plants.</p>
+<div class="hero-stats">
+<div class="stat">
+<div class="label">US factory shipments</div>
+<div class="value">$89B</div>
+<div class="note">2022 · NAICS 337</div>
+</div>
+<div class="stat">
+<div class="label">2024 shipments</div>
+<div class="value">$85B</div>
+<div class="note">Slightly softer vs 2022 peak</div>
+</div>
+<div class="stat">
+<div class="label">Scale vs top targets</div>
+<div class="value">Smaller</div>
+<div class="note">Still sizable, but below F&amp;B / auto / metal</div>
+</div>
+</div>
+<div class="card">
+<h2>What this industry actually does</h2>
+<p>US factories cut wood/metal, build frames, upholster seats/sofas, finish surfaces, and package furniture for homes, offices, hotels, and institutions.</p>
+</div>
+<div class="card">
+<h2>How a typical plant operates</h2>
+<div class="flow">
+<div class="step">1. Cut<span>CNC / saw</span></div>
+<div class="step">2. Frame<span>Build structure</span></div>
+<div class="step">3. Upholster<span>Foam &amp; fabric</span></div>
+<div class="step">4. Finish<span>Paint / stain</span></div>
+<div class="step">5. Pack<span>Wrap &amp; ship</span></div>
+</div>
+<p>Upholstery is still very human/craft heavy. Packaging and metal welding are more robot-friendly.</p>
+</div>
+<div class="card">
+<h2>Large US companies</h2>
+<div class="company">
+<div><strong>Bassett Furniture</strong></div>
+<div class="rev">US upholstery manufacturer</div>
+<div class="desc">Website: <a href="https://www.bassettfurniture.com">bassettfurniture.com</a></div>
+</div>
+<div class="company">
+<div><strong>La-Z-Boy · MillerKnoll · Steelcase · Ashley</strong></div>
+<div class="rev">Major furniture brands / makers</div>
+<div class="desc"><a href="https://www.la-z-boy.com">la-z-boy.com</a> · <a href="https://www.millerknoll.com">millerknoll.com</a> · <a href="https://www.steelcase.com">steelcase.com</a></div>
+</div>
+<div class="callout">Lower priority for DHLabs first wave because much labor is craft upholstery, and industry size is smaller than food/auto/metal.</div>
+</div>
+<div class="card">
+<h2>YouTube links</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=I-DGBlCx2oc" rel="noopener" target="_blank"><span class="kind">YouTube</span>Bassett Furniture upholstery factory<span class="url">youtube.com/watch?v=I-DGBlCx2oc</span></a>
+<a href="https://www.youtube.com/watch?v=O5bKc6WgfVw" rel="noopener" target="_blank"><span class="kind">YouTube</span>Dining chair manufacturing process<span class="url">youtube.com/watch?v=O5bKc6WgfVw</span></a>
+<a href="https://savoyfurniture.com/plant-tour-video/" rel="noopener" target="_blank"><span class="kind">US plant</span>Savoy Furniture Pennsylvania plant tour<span class="url">savoyfurniture.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Useful websites</h2>
+<div class="links">
+<a href="https://fred.stlouisfed.org/data/AIES337RCTUS" rel="noopener" target="_blank"><span class="kind">Data</span>Furniture shipments<span class="url">fred.stlouisfed.org</span></a>
+<a href="https://www.afmaahome.org" rel="noopener" target="_blank"><span class="kind">Association</span>American Home Furnishings Alliance<span class="url">afmaahome.org</span></a>
+</div>
+</div>
+<div class="footer">Coldloop match count: PENDING COLDLOOP DATA</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="pharma">
+<!-- Pharmaceuticals -->
+<div class="wrap">
+<nav><a href="#index">← All industries</a></nav>
+<p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">NAICS 3254 / Rx market</span></p>
+<h1>Pharmaceutical Manufacturing</h1>
+<p class="subtitle">This industry makes medicines — tablets, capsules, injectables, and packaged drugs — under strict US regulation.</p>
+<div class="hero-stats">
+<div class="stat">
+<div class="label">US prescription drug market</div>
+<div class="value">$517B</div>
+<div class="note">2024 reported Rx sales (Hardman &amp; Co)</div>
+</div>
+<div class="stat">
+<div class="label">Brand-name manufacturing</div>
+<div class="value">$263B</div>
+<div class="note">IBISWorld 2024 estimate</div>
+</div>
+<div class="stat">
+<div class="label">Entry difficulty</div>
+<div class="value">Very high</div>
+<div class="note">FDA / validation heavy</div>
+</div>
+</div>
+<div class="card">
+<h2>What this industry actually does</h2>
+<p>Pharma plants formulate active ingredients into tablets, capsules, or sterile liquids, then inspect, package, serialize, and release batches only after quality approval.</p>
+</div>
+<div class="card">
+<h2>How a typical plant operates</h2>
+<div class="flow">
+<div class="step">1. QA release<span>Raw materials</span></div>
+<div class="step">2. Make dose<span>Blend / fill</span></div>
+<div class="step">3. Inspect<span>Visual / auto</span></div>
+<div class="step">4. Pack<span>Blister / bottle</span></div>
+<div class="step">5. Carton<span>Case &amp; ship</span></div>
+</div>
+</div>
+<div class="card">
+<h2>Large US companies (very high turnover)</h2>
+<div class="company">
+<div><strong>AbbVie</strong></div>
+<div class="rev">~$43B US Rx sales (2024 ranking)</div>
+<div class="desc">Website: <a href="https://www.abbvie.com">abbvie.com</a></div>
+</div>
+<div class="company">
+<div><strong>Johnson &amp; Johnson</strong></div>
+<div class="rev">~$34B US Rx sales</div>
+<div class="desc">Website: <a href="https://www.jnj.com">jnj.com</a></div>
+</div>
+<div class="company">
+<div><strong>Eli Lilly</strong></div>
+<div class="rev">~$30B US revenue (2024 10-K)</div>
+<div class="desc">Website: <a href="https://www.lilly.com">lilly.com</a></div>
+</div>
+<div class="company">
+<div><strong>Pfizer · Merck · Bristol Myers Squibb · Amgen</strong></div>
+<div class="rev">Multi‑billion US sales each</div>
+<div class="desc"><a href="https://www.pfizer.com">pfizer.com</a> · <a href="https://www.merck.com">merck.com</a> · <a href="https://www.bms.com">bms.com</a> · <a href="https://www.amgen.com">amgen.com</a></div>
+</div>
+<div class="callout">Huge money, but hard first market for a new robotics seller because of validation, cleanroom rules, and long sales cycles. Better as a later wave after F&amp;B / metal / plastics wins.</div>
+</div>
+<div class="card">
+<h2>Where robots can help</h2>
+<ul>
+<li>Secondary packaging / case packing</li>
+<li>Palletizing in pack halls</li>
+<li>Selected inspection handling (with partners)</li>
+</ul>
+</div>
+<div class="card">
+<h2>YouTube links</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=R5Q8e0v7Dn8" rel="noopener" target="_blank"><span class="kind">YouTube</span>Sterile ampule fill + pack plant tour<span class="url">youtube.com/watch?v=R5Q8e0v7Dn8</span></a>
+<a href="https://www.youtube.com/watch?v=OSj8XzlKvsM" rel="noopener" target="_blank"><span class="kind">YouTube</span>AstraZeneca biologics fill/pack<span class="url">youtube.com/watch?v=OSj8XzlKvsM</span></a>
+<a href="https://www.youtube.com/watch?v=x505BIzibFo" rel="noopener" target="_blank"><span class="kind">YouTube</span>Tablet / capsule manufacturing plant<span class="url">youtube.com/watch?v=x505BIzibFo</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Useful websites</h2>
+<div class="links">
+<a href="https://www.fda.gov" rel="noopener" target="_blank"><span class="kind">Regulator</span>US FDA<span class="url">fda.gov</span></a>
+<a href="https://www.phrma.org" rel="noopener" target="_blank"><span class="kind">Association</span>PhRMA<span class="url">phrma.org</span></a>
+<a href="https://www.lilly.com" rel="noopener" target="_blank"><span class="kind">Company</span>Eli Lilly<span class="url">lilly.com</span></a>
+<a href="https://www.jnj.com" rel="noopener" target="_blank"><span class="kind">Company</span>Johnson &amp; Johnson<span class="url">jnj.com</span></a>
+</div>
+</div>
+<div class="footer">Coldloop match count: PENDING COLDLOOP DATA</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="pepsico">
+<!-- PepsiCo / Frito-Lay -->
+<div class="wrap">
+<nav><a href="#food">← Food &amp; Beverage companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+<h1>PepsiCo / Frito-Lay</h1>
+<p class="subtitle">Large US snacks + beverage manufacturer. Strong target for packing and palletizing robotics.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">PepsiCo total revenue</div><div class="value">$91.9B</div><div class="note">FY 2024 net revenue</div></div>
+<div class="stat"><div class="label">Frito-Lay North America</div><div class="value">$24.8B</div><div class="note">Snacks division 2024</div></div>
+<div class="stat"><div class="label">Pepsi beverages NA</div><div class="value">$27.8B</div><div class="note">PBNA division 2024</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>PepsiCo makes and sells snacks (Lay’s, Doritos, Cheetos, Fritos, Tostitos, Ruffles) and beverages (Pepsi, Gatorade, Tropicana brands in portfolio history, Mountain Dew, etc.). Frito-Lay North America runs snack manufacturing across the US and Canada.</p>
+<ul>
+<li><strong>HQ:</strong> Purchase, New York (PepsiCo) · Plano, Texas (Frito-Lay significant ops)</li>
+<li><strong>What they make in US plants:</strong> potato chips, tortilla chips, corn chips, cheese snacks, beverages/concentrate network</li>
+</ul>
+</div>
+<div class="callout">
+<strong>What to look for on each factory card:</strong> highlighted <em>high-potential / high-revenue</em> robotic-arm use cases tied to that plant’s process — not specialty fryers or conveyors.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Frito-Lay — Casa Grande, Arizona</h3>
+<div class="loc">Casa Grande–Maricopa Highway area · snack manufacturing · ~90M lb / ~17M cases/year (public coverage)</div>
+<p><strong>Process they follow:</strong></p>
+<ol>
+<li>Potato trucks / rail materials arrive</li>
+<li>Unload → wash → peel → sort → slice → fry (automated continuous process)</li>
+<li>Salt / seasoning applied</li>
+<li>Package into bags (VFFS)</li>
+<li>Case and ship</li>
+</ol>
+<p>Also runs lines for Cheetos, Fritos, tortilla chips, SunChips.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Case packing after bagging</strong> — pick bags from conveyor / collation and place into cases at high rate.
+              <span class="why">Why: multi-SKU snack lines still use people at secondary pack; plant ships millions of cases/year.</span></li>
+<li><strong>Palletizing finished cases</strong> — stack cases onto pallets for warehouse/truck.
+              <span class="why">Why: repetitive heavy end-of-line work; clear robotic-arm sale with short payback on volume.</span></li>
+<li><strong>Depalletizing / staging empty cases or packaging materials</strong> — unload inbound packaging for line feed.
+              <span class="why">Why: supports continuous high-speed bagging; labor still common on material prep.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Frito-Lay — Perry, Georgia</h3>
+<div class="loc">Houston County, GA · ~990,000 sq ft plant</div>
+<p><strong>Products:</strong> Lay’s, Ruffles, Fritos, Tostitos, Doritos, SunChips</p>
+<p><strong>Process:</strong> receive raw commodities → cook/fry → season → bag → warehouse/distribute.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Multi-line bag-to-case packing</strong> — same arm cell pattern across several snack brands.
+              <span class="why">Why: mega plant = many parallel EOL cells; one proven demo can scale across lines.</span></li>
+<li><strong>Mixed-SKU palletizing</strong> — build pallets for warehouse/distribution.
+              <span class="why">Why: high case volume + labor shortage in packing rooms.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Frito-Lay — Bakersfield, California</h3>
+<div class="loc">28801 Highway 58, Bakersfield, CA · potato chip manufacturing</div>
+<p>Chip production confirmed in FDA/public facility records.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Chip bag case packing</strong> — bag → case after VFFS.
+              <span class="why">Why: classic snack EOL; DHLabs arm + vision/gripper fit.</span></li>
+<li><strong>Case palletizing</strong> — finished goods to pallet.
+              <span class="why">Why: high throughput chip plant; standard industrial arm application.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Frito-Lay — Vancouver, Washington</h3>
+<div class="loc">4808 NW Fruit Valley Road, Vancouver, WA · potato chip manufacturing</div>
+<p>Potato chip manufacturing plant.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Bag / case packing</strong> and <strong>palletizing</strong> on chip lines.
+              <span class="why">Why: same high-volume snack pattern as other Frito-Lay chip plants.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Other noted Frito-Lay plants</h3>
+<div class="loc">Topeka, KS and additional US network plants</div>
+<p>PepsiCo 10-K: FLNA uses a distributed network of manufacturing plants, warehouses, and DCs across North America.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases (network-wide)</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Repeatable EOL packing cell</strong> — sell the same bag-to-case + palletize cell across the US plant network.
+              <span class="why">Why: highest revenue path — one use case, many sites, PepsiCo-scale budgets.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / video resources</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=APvI8kJOzBQ" rel="noopener" target="_blank"><span class="kind">YouTube</span>Lay’s chip factory process (Food Factory)<span class="url">https://www.youtube.com/watch?v=APvI8kJOzBQ</span></a>
+<a href="https://www.youtube.com/watch?v=baYtHSmmlGU" rel="noopener" target="_blank"><span class="kind">YouTube</span>Pepsi factory tour<span class="url">https://www.youtube.com/watch?v=baYtHSmmlGU</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Websites</h2>
+<div class="links">
+<a href="https://www.pepsico.com" rel="noopener" target="_blank"><span class="kind">Company</span>PepsiCo<span class="url">https://www.pepsico.com</span></a>
+<a href="https://www.fritolay.com" rel="noopener" target="_blank"><span class="kind">Division</span>Frito-Lay<span class="url">https://www.fritolay.com</span></a>
+<a href="https://investors.pepsico.com" rel="noopener" target="_blank"><span class="kind">Investors</span>PepsiCo Investor Relations<span class="url">https://investors.pepsico.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Contacts (official)</h2>
+<div class="contact-grid">
+<div>
+<strong>Headquarters</strong>
+          PepsiCo, Inc.<br/>
+          Purchase, New York (principal executive office per 10-K)
+        </div>
+<div>
+<strong>Investor Relations</strong>
+<a href="https://investors.pepsico.com">investors.pepsico.com</a><br/>
+          Use IR contact form / listed IR phone on investor site
+        </div>
+<div>
+<strong>Frito-Lay</strong>
+          Plano, Texas significant corporate/R&amp;D properties
+        </div>
+<div>
+<strong>Careers / plant hiring</strong>
+<a href="https://www.pepsicojobs.com">pepsicojobs.com</a>
+</div>
+</div>
+<p style="font-family:Arial;font-size:13px;color:#5b6b7c">Do not use scraped personal emails. Use official IR / corporate channels for outreach.</p>
+</div>
+<div class="footer">Sources: PepsiCo FY2024 10-K; public plant coverage (Casa Grande, Perry); FDA facility addresses for Bakersfield/Vancouver.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="tyson">
+<!-- Tyson Foods -->
+<div class="wrap">
+<nav><a href="#food">← Food &amp; Beverage companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+<h1>Tyson Foods</h1>
+<p class="subtitle">One of the largest US protein companies. Chicken, beef, pork, and prepared foods.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Total sales FY2024</div><div class="value">$53.3B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">Beef segment</div><div class="value">$20.5B</div><div class="note">FY2024</div></div>
+<div class="stat"><div class="label">Chicken segment</div><div class="value">$16.4B</div><div class="note">FY2024</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>Tyson Foods processes chicken, beef, and pork and makes prepared foods (Jimmy Dean, Hillshire Farm, Ball Park, etc.). It runs a vertically integrated chicken system from breeding/feed to processing and packaging.</p>
+<ul>
+<li><strong>HQ:</strong> 2200 W. Don Tyson Parkway, Springdale, AR 72762</li>
+<li><strong>Phone:</strong> (479) 290-4000</li>
+<li><strong>US footprint (FY2024 10-K):</strong> Chicken ~169 facilities · Beef 12 · Pork 6 · Prepared Foods 37</li>
+</ul>
+</div>
+<div class="card">
+<h2>How their chicken factories operate (current process)</h2>
+<p>From Tyson’s own description (vertical chicken process):</p>
+<ol>
+<li>Breeding / hatching</li>
+<li>Chicks raised by contract farmers</li>
+<li>Birds transported to processing plants</li>
+<li>Harvesting / dressing</li>
+<li>Cutting, deboning, packaging</li>
+<li>Further-processing (nuggets, strips, patties) where applicable</li>
+<li>Distribution centers → customers</li>
+</ol>
+<div class="callout">Humans are still heavy in cut-up, tray packing, and some further-processing. This is where robotic tray packing / case packing use cases come from.</div>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> each plant type lists the highest-potential, highest-revenue robotic-arm use cases for that process.
+    </div>
+<div class="card">
+<h2>Named / notable US plants + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Chicken processing network</h3>
+<div class="loc">Multiple US states · capacity ~42 million head/week · e.g. Dexter, Sedalia, Noel MO (public coverage)</div>
+<p>Process: receive birds → harvest/dress → cut-up / debone → tray or bulk pack → case → cold ship. Humans still heavy in cut-up, tray packing, further-processing.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Tray packing of chicken parts</strong> — pick portions into retail trays to weight/pattern.
+              <span class="why">Why: labor-intensive, cold, repetitive; plants run millions of birds/week — top protein robotics beachhead.</span></li>
+<li><strong>Case packing of filled trays</strong> — trays into shipping cases.
+              <span class="why">Why: natural next cell after tray pack; high case volume, clear arm fit.</span></li>
+<li><strong>Cold-room palletizing</strong> — stack cases for DC/truck.
+              <span class="why">Why: harsh environment + heavy lifting; plants will pay for reliability.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Beef plants</h3>
+<div class="loc">12 US beef facilities (FY2024) · Beef segment $20.5B</div>
+<p>Process: receive cattle → harvest → fabrication into cuts → vacuum/combo/case pack → cold ship.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Boxed-beef case packing / handling</strong> — place cut packs into cases or handle heavy boxes.
+              <span class="why">Why: heavy product, high injury risk, large plant budgets.</span></li>
+<li><strong>Palletizing of boxed beef</strong> — cold warehouse staging.
+              <span class="why">Why: high revenue per cell; same pattern across all 12 plants.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Pork plants</h3>
+<div class="loc">6 US pork facilities</div>
+<p>Process: receive hogs → harvest → cut / pack → ship.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Cut packing / case packing</strong> and <strong>palletizing</strong> in cold rooms.
+              <span class="why">Why: same labor/injury drivers as beef; fewer sites but still high volume.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Prepared Foods plants</h3>
+<div class="loc">37 US facilities · Jimmy Dean, Hillshire, Ball Park, etc.</div>
+<p>Process: further-process proteins → form/cook/freeze → primary pack → case → distribute.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Carton / case packing</strong> on frozen/prepared lines.
+              <span class="why">Why: 37 plants = large multi-site revenue; SKU variety favors flexible arm cells.</span></li>
+<li><strong>Palletizing</strong> of finished cases.
+              <span class="why">Why: standard high-ROI arm application at end of line.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / video resources</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=sOdWATSvRlc" rel="noopener" target="_blank"><span class="kind">YouTube</span>RoboBatcher poultry tray packing (industry process analog)<span class="url">https://www.youtube.com/watch?v=sOdWATSvRlc</span></a>
+<a href="https://jbtmarel.com/en/customer-stories/bell-evans-plant-of-the-year/" rel="noopener" target="_blank"><span class="kind">US poultry plant story</span>Bell &amp; Evans PA plant robotics example<span class="url">jbtmarel.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Websites</h2>
+<div class="links">
+<a href="https://www.tysonfoods.com" rel="noopener" target="_blank"><span class="kind">Company</span>Tyson Foods<span class="url">https://www.tysonfoods.com</span></a>
+<a href="https://ir.tyson.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Tyson Investor Relations<span class="url">https://ir.tyson.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Contacts (official)</h2>
+<div class="contact-grid">
+<div>
+<strong>Headquarters</strong>
+          2200 W. Don Tyson Pkwy<br/>
+          Springdale, AR 72762<br/>
+          Phone: (479) 290-4000
+        </div>
+<div>
+<strong>Investor Relations</strong>
+          Email: ir@tyson.com<br/>
+          Phone: 1-800-643-3410 ext. 4524
+        </div>
+<div>
+<strong>Investor contact (press release)</strong>
+          Sean Cornett · 479-466-0401
+        </div>
+<div>
+<strong>Media contact (press release)</strong>
+          Laura Burns · 479-713-9890
+        </div>
+</div>
+</div>
+<div class="footer">Sources: Tyson FY2024 results release; Tyson FY2024 10-K; Tyson Facts page.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="jbs">
+<!-- JBS USA -->
+<div class="wrap">
+<nav><a href="#food">← Food &amp; Beverage companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+<h1>JBS USA</h1>
+<p class="subtitle">One of the largest US protein processors — beef, pork, poultry (Pilgrim’s), prepared foods.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">US market position</div><div class="value">#1 Beef</div><div class="note">Also #2 pork · #2 poultry</div></div>
+<div class="stat"><div class="label">Beef plants (US)</div><div class="value">9</div><div class="note">Company disclosed</div></div>
+<div class="stat"><div class="label">Pork plants (US)</div><div class="value">5</div><div class="note">+ Pilgrim’s poultry network</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>JBS USA processes beef and pork and, through Pilgrim’s, is a major US chicken producer. Products go to retail, foodservice, and export.</p>
+<ul>
+<li><strong>HQ:</strong> 1770 Promontory Circle, Greeley, CO 80634</li>
+<li><strong>Phone:</strong> 970-506-8000</li>
+<li><strong>Website:</strong> <a href="https://jbsfoodsgroup.com">jbsfoodsgroup.com</a></li>
+</ul>
+<div class="callout">Exact consolidated US revenue fluctuates by reporting entity (JBS USA vs Pilgrim’s public filings). Treat as a top-tier high-volume processor regardless of which subsidiary owns a given plant.</div>
+</div>
+<div class="card">
+<h2>Current process (protein plants)</h2>
+<ol>
+<li>Receive livestock</li>
+<li>Harvest / primary processing</li>
+<li>Fabrication into cuts</li>
+<li>Pack (vacuum, tray, combo bins, cases)</li>
+<li>Chill / freeze</li>
+<li>Palletize → cold storage → ship</li>
+</ol>
+<p>For poultry (Pilgrim’s): hatch/grow partners → processing → cut-up/debone → tray or bulk pack → ship.</p>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential / high-revenue robotic-arm use cases for each plant type.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Beef plants</h3>
+<div class="loc">Greeley CO · Grand Island NE · Cactus TX · Hyrum UT · Souderton PA (+ other of 9 US beef plants)</div>
+<p>Process: receive livestock → harvest → fabrication → vacuum/tray/combo pack → chill → palletize → ship.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Boxed-beef handling &amp; case packing</strong> — move/pack heavy cut boxes after fabrication.
+              <span class="why">Why: #1 US beef processor; heavy, cold, injury-prone work with big plant CapEx budgets.</span></li>
+<li><strong>Cold palletizing</strong> — stack cases for outbound.
+              <span class="why">Why: repeats across all beef sites; high revenue multi-plant deal potential.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Pork plants</h3>
+<div class="loc">Ottumwa IA · Marshalltown IA · Worthington MN · Beardstown IL (+ other of 5 US pork plants)</div>
+<p>Process: receive hogs → harvest → cut → pack → cold ship.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Cut packing / case packing</strong> and <strong>palletizing</strong>.
+              <span class="why">Why: same cold EOL labor gap as beef; #2 US pork position.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Poultry — Pilgrim’s USA</h3>
+<div class="loc">Operations in 14 states + Puerto Rico</div>
+<p>Process: process → cut-up/debone → tray or bulk pack → case → cold chain.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Poultry tray packing</strong> — parts into retail trays.
+              <span class="why">Why: highest poultry robotics demand; vision + arm; #2 US poultry scale.</span></li>
+<li><strong>Tray-to-case packing</strong> and <strong>cold palletizing</strong>.
+              <span class="why">Why: full EOL chain; sell cells plant-by-plant across many states.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / video resources</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=sOdWATSvRlc" rel="noopener" target="_blank"><span class="kind">YouTube</span>Poultry tray packing robot example<span class="url">https://www.youtube.com/watch?v=sOdWATSvRlc</span></a>
+<a href="https://jbsfoodsgroup.com/locations/united-states" rel="noopener" target="_blank"><span class="kind">Company page</span>JBS United States locations overview<span class="url">https://jbsfoodsgroup.com/locations/united-states</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Websites</h2>
+<div class="links">
+<a href="https://jbsfoodsgroup.com" rel="noopener" target="_blank"><span class="kind">Company</span>JBS Foods Group<span class="url">https://jbsfoodsgroup.com</span></a>
+<a href="https://jbsfoodsgroup.com/businesses/jbs-foods-usa" rel="noopener" target="_blank"><span class="kind">Business unit</span>JBS Foods USA<span class="url">https://jbsfoodsgroup.com/businesses/jbs-foods-usa</span></a>
+<a href="https://www.pilgrims.com" rel="noopener" target="_blank"><span class="kind">Poultry</span>Pilgrim’s<span class="url">https://www.pilgrims.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Contacts (official)</h2>
+<div class="contact-grid">
+<div>
+<strong>Headquarters</strong>
+          1770 Promontory Circle<br/>
+          Greeley, CO 80634<br/>
+          Phone: 970-506-8000
+        </div>
+<div>
+<strong>Company sites</strong>
+<a href="https://jbsfoodsgroup.com">jbsfoodsgroup.com</a><br/>
+          Use official contact / careers / media pages for outreach
+        </div>
+</div>
+</div>
+<div class="footer">Sources: JBS Foods Group US pages; public plant listings; sustainability/about disclosures.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="kraft">
+<!-- Kraft Heinz -->
+<div class="wrap">
+<nav><a href="#food">← Food &amp; Beverage companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+<h1>Kraft Heinz</h1>
+<p class="subtitle">Major US packaged foods company. Ketchup, sauces, and many grocery brands.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Total net sales 2024</div><div class="value">$25.8B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">North America sales</div><div class="value">$19.5B</div><div class="note">2024</div></div>
+<div class="stat"><div class="label">US manufacturing plants</div><div class="value">~30</div><div class="note">Company “Made By Us”</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>Kraft Heinz makes ketchup, sauces, cheeses, and other packaged foods. It employs 14,000+ people in the US across about 30 manufacturing facilities.</p>
+<ul>
+<li><strong>Principal executive office:</strong> One PPG Place, Pittsburgh, PA 15222</li>
+<li><strong>Phone:</strong> (412) 456-5700</li>
+<li><strong>Also:</strong> Chicago co-headquarters presence</li>
+<li><strong>Website:</strong> <a href="https://www.kraftheinzcompany.com">kraftheinzcompany.com</a></li>
+</ul>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential / high-revenue robotic-arm use cases for each plant.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Heinz ketchup — Fremont, Ohio</h3>
+<div class="loc">One of two US plants making Heinz ketchup for America</div>
+<p><strong>Process:</strong></p>
+<ol>
+<li>Tomatoes harvested (often California Central Valley partners)</li>
+<li>Converted to tomato paste (e.g., Los Banos, CA processing)</li>
+<li>Paste shipped to ketchup plant</li>
+<li>Blended with sugar, vinegar, spices in “ketchup kitchen”</li>
+<li>Cook / quality check</li>
+<li>Bottle fill → cap → label</li>
+<li>Tray / case pack → palletize → ship</li>
+</ol>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Bottle tray / case packing</strong> — after fill/cap/label, pack bottles into trays or cases.
+              <span class="why">Why: fill lines are specialty equipment; packing still needs flexible arms for SKU changes.</span></li>
+<li><strong>Palletizing finished ketchup cases</strong>.
+              <span class="why">Why: high daily bottle volume; clear high-ROI EOL cell.</span></li>
+<li><strong>Ingredient tote / bag handling</strong> into kitchen staging.
+              <span class="why">Why: repetitive heavy bag/tote lifts; good secondary arm sale.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Heinz ketchup — Muscatine, Iowa</h3>
+<div class="loc">Second US ketchup manufacturing plant</div>
+<p>Same ketchup family as Fremont: paste → recipe cook → fill/pack.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Case packing</strong> and <strong>palletizing</strong> on ketchup/sauce lines.
+              <span class="why">Why: twin of Fremont — same proven cell can be sold to both plants.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Other Kraft Heinz US plants</h3>
+<div class="loc">~30 US manufacturing facilities · sauces and packaged grocery brands</div>
+<p>Product mix varies by site; EOL packing is the common robotics beachhead.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases (network-wide)</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Flexible case packing + palletizing cell</strong> for sauces/grocery lines across ~30 plants.
+              <span class="why">Why: North America ~$19.5B sales; multi-site rollout = largest revenue path.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / video resources</h2>
+<div class="links">
+<a href="https://www.businessinsider.com/how-heinz-produce-18-million-bottles-of-tomato-ketchup-day-2020-2" rel="noopener" target="_blank"><span class="kind">Video article</span>Heinz ketchup factory walkthrough (Business Insider)<span class="url">businessinsider.com</span></a>
+<a href="https://www.youtube.com/watch?v=OnTlf_HMC-c" rel="noopener" target="_blank"><span class="kind">YouTube</span>Kraft-Heinz ketchup filling lines<span class="url">https://www.youtube.com/watch?v=OnTlf_HMC-c</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Websites</h2>
+<div class="links">
+<a href="https://www.kraftheinzcompany.com" rel="noopener" target="_blank"><span class="kind">Company</span>Kraft Heinz<span class="url">https://www.kraftheinzcompany.com</span></a>
+<a href="https://www.kraftheinz.com/made-by-us" rel="noopener" target="_blank"><span class="kind">US manufacturing</span>Made By Us<span class="url">https://www.kraftheinz.com/made-by-us</span></a>
+<a href="https://ir.kraftheinzcompany.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Investor Relations<span class="url">https://ir.kraftheinzcompany.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Contacts (official)</h2>
+<div class="contact-grid">
+<div>
+<strong>Headquarters</strong>
+          One PPG Place<br/>
+          Pittsburgh, PA 15222<br/>
+          Phone: (412) 456-5700
+        </div>
+<div>
+<strong>Investor Relations</strong>
+          Use IR portal:<br/>
+<a href="https://ir.kraftheinzcompany.com">ir.kraftheinzcompany.com</a>
+</div>
+</div>
+</div>
+<div class="footer">Sources: Kraft Heinz 2024 results; SEC filings; NPR/Chowhound ketchup plant reporting; company Made By Us page.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="generalmills">
+<!-- General Mills -->
+<div class="wrap">
+<nav><a href="#food">← Food &amp; Beverage companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+<h1>General Mills</h1>
+<p class="subtitle">Large US packaged foods manufacturer — cereal, snacks, baking, pet food, foodservice.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Net sales FY2024</div><div class="value">$19.9B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">US production plants</div><div class="value">26</div><div class="note">Of 42 global plants</div></div>
+<div class="stat"><div class="label">N. America Retail</div><div class="value">$12.5B</div><div class="note">Largest segment FY2024</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>General Mills manufactures branded foods (cereal, snacks, baking mixes, yogurt brands in portfolio history, pet food via Blue Buffalo, foodservice products).</p>
+<ul>
+<li><strong>HQ:</strong> Number One General Mills Boulevard, Minneapolis, MN 55426</li>
+<li><strong>Phone:</strong> (763) 764-7600</li>
+<li><strong>Website:</strong> <a href="https://www.generalmills.com">generalmills.com</a></li>
+</ul>
+</div>
+<div class="card">
+<h2>How plants typically operate</h2>
+<ol>
+<li>Receive grain / ingredients</li>
+<li>Mix / cook / form product (cereal, snacks, dough, pet food, etc.)</li>
+<li>Dry / cool as needed</li>
+<li>Primary package (bag, box, pouch)</li>
+<li>Secondary case pack</li>
+<li>Warehouse / distribute (~17M sq ft warehouse/distribution space supporting US ops)</li>
+</ol>
+<div class="callout">Exact process differs by product line (cereal vs snacks vs pet food), but end-of-line packing/palletizing is the common robotics beachhead.</div>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential / high-revenue robotic-arm use cases for each plant group.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>North America Retail plants</h3>
+<div class="loc">Buffalo NY · Covington GA · Reed City MI · Cincinnati/Wellston OH · Belvidere/Geneva IL · Fridley MN · Hannibal MO · Cedar Rapids IA · Albuquerque NM · Milwaukee WI · Murfreesboro TN</div>
+<p>Process: receive ingredients → mix/cook/form → dry/cool → primary pack → case → warehouse.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Carton / case packing</strong> on cereal and snack lines.
+              <span class="why">Why: many parallel retail plants; one EOL cell design scales across the network.</span></li>
+<li><strong>Flexible multipack / variety packing</strong> where humans still hand-pack.
+              <span class="why">Why: high labor cost on changeovers; arm + vision wins vs fixed specialty machines.</span></li>
+<li><strong>Palletizing</strong> finished cases.
+              <span class="why">Why: standard high-ROI arm sale feeding large warehouse footprint.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Pet food plants</h3>
+<div class="loc">Richmond, Indiana · Joplin, Missouri</div>
+<p>Process: ingredient receive → mix/extrude/cook → dry → package → case/pallet.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Bag/box case packing</strong> and <strong>palletizing</strong> of pet food.
+              <span class="why">Why: heavy bags/cases; Blue Buffalo volume supports CapEx.</span></li>
+<li><strong>Ingredient bag / tote loading</strong> to mix lines.
+              <span class="why">Why: repetitive material handling; machine-tending style arm cell.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>North America Foodservice plants</h3>
+<div class="loc">Chanhassen MN · Joplin MO · St. Charles MO · Green Bay WI</div>
+<p>Make foodservice products for restaurants/institutions → pack → distribute.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Case packing</strong> and <strong>palletizing</strong> of foodservice packs.
+              <span class="why">Why: bulk packs, fewer SKUs than retail — easier first robot install.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / video resources</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=rXK88eqpVcI" rel="noopener" target="_blank"><span class="kind">YouTube</span>Cookie/biscuit factory packing labor example<span class="url">https://www.youtube.com/watch?v=rXK88eqpVcI</span></a>
+<a href="https://www.packagingstrategies.com/articles/83956-kellogg-s-mini-cookie-plant-gets-it-together" rel="noopener" target="_blank"><span class="kind">Industry analog</span>US cookie plant hand-pack description (Kellogg Charlotte)<span class="url">packagingstrategies.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Websites</h2>
+<div class="links">
+<a href="https://www.generalmills.com" rel="noopener" target="_blank"><span class="kind">Company</span>General Mills<span class="url">https://www.generalmills.com</span></a>
+<a href="https://investors.generalmills.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Investor Relations<span class="url">https://investors.generalmills.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Contacts (official)</h2>
+<div class="contact-grid">
+<div>
+<strong>Headquarters</strong>
+          Number One General Mills Boulevard<br/>
+          Minneapolis, MN 55426<br/>
+          Phone: (763) 764-7600
+        </div>
+<div>
+<strong>Investor Relations</strong>
+          Jeff Siemon: +1-763-764-2301<br/>
+          (from company press contacts)
+        </div>
+<div>
+<strong>Media</strong>
+          Chelcy Walker: +1-763-764-6364
+        </div>
+<div>
+<strong>IR portal</strong>
+<a href="https://investors.generalmills.com">investors.generalmills.com</a>
+</div>
+</div>
+</div>
+<div class="footer">Sources: General Mills FY2024 10-K / annual report; FY2024 earnings release.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="coke">
+<!-- Coca-Cola Consolidated -->
+<div class="wrap">
+<nav><a href="#food">← Food &amp; Beverage companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">United States</span></p>
+<h1>Coca-Cola Consolidated</h1>
+<p class="subtitle">Largest Coca-Cola bottler in the United States. Makes, sells, and distributes beverages.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Net sales 2024</div><div class="value">$6.9B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">Manufacturing plants</div><div class="value">11</div><div class="note">US production centers</div></div>
+<div class="stat"><div class="label">Distribution / sales centers</div><div class="value">~60</div><div class="note">~350M cases/year capability</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>Coca-Cola Consolidated manufactures and distributes Coca-Cola and partner beverages across 14 states + D.C. About 85% of bottle/can volume is The Coca-Cola Company products.</p>
+<ul>
+<li><strong>HQ:</strong> Charlotte, North Carolina</li>
+<li><strong>Employees:</strong> ~17,000</li>
+<li><strong>Website:</strong> <a href="https://www.cokeconsolidated.com">cokeconsolidated.com</a></li>
+</ul>
+</div>
+<div class="card">
+<h2>Current bottling process (company-described)</h2>
+<ol>
+<li>Buy concentrate + sweetener + packaging materials</li>
+<li>Blend beverage to formula</li>
+<li>Clean bottle/can interiors</li>
+<li>Fill containers</li>
+<li>Apply lids/closures + date codes</li>
+<li>Assemble packages (shrink/tray/case)</li>
+<li>Move into warehouses → distribute</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Note:</strong> Mega fill lines are already automated. Highest-potential arm sales are secondary packaging / palletizing and flexible mid-size lines — highlighted on each factory card.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Snyder Production Center — Charlotte, NC</h3>
+<div class="loc">Largest plant · ~650,000 sq ft · 4 bottle + 2 can lines · ~40M cases/year</div>
+<p><strong>Products:</strong> Coke, Diet Coke, Sprite, Minute Maid lemonade, Dasani, etc.</p>
+<p><strong>Process:</strong> fill → close → secondary package → warehouse/distribution (Vertique DC nearby).</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Flexible secondary case / multipack packing</strong> on SKU-change lines.
+              <span class="why">Why: primary fill is locked specialty equipment; flexible pack is where arms win.</span></li>
+<li><strong>High-speed palletizing</strong> of ~40M cases/year throughput class.
+              <span class="why">Why: mega volume = strong CapEx case; flagship demo plant.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Other manufacturing plants (11 total)</h3>
+<div class="loc">Indianapolis IN · Cincinnati OH · Sandston VA · West Memphis AR · Roanoke VA · Twinsburg OH · Nashville TN · Baltimore MD · Silver Spring MD · (+ others)</div>
+<p>Same bottling family: blend → fill → close → assemble packages → warehouse → distribute (~60 DCs).</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>EOL case packing + palletizing cell</strong> rolled across the 11-plant network.
+              <span class="why">Why: $6.9B bottler; mid-size plants often have more manual secondary pack than Charlotte.</span></li>
+<li><strong>Empty packaging depalletize / line feed</strong>.
+              <span class="why">Why: keeps fill lines running; repetitive arm-friendly work.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / video resources</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=2MFHGU-ZXGs" rel="noopener" target="_blank"><span class="kind">YouTube</span>Coca-Cola bottling plant process<span class="url">https://www.youtube.com/watch?v=2MFHGU-ZXGs</span></a>
+<a href="https://www.youtube.com/watch?v=8bl9EM4ceFg" rel="noopener" target="_blank"><span class="kind">YouTube</span>Coca-Cola factory tour (rinser-filler-capper)<span class="url">https://www.youtube.com/watch?v=8bl9EM4ceFg</span></a>
+<a href="https://www.charlotteobserver.com/news/business/article302281349.html" rel="noopener" target="_blank"><span class="kind">Article</span>Inside Charlotte Snyder Production Center<span class="url">charlotteobserver.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Websites</h2>
+<div class="links">
+<a href="https://www.cokeconsolidated.com" rel="noopener" target="_blank"><span class="kind">Company</span>Coca-Cola Consolidated<span class="url">https://www.cokeconsolidated.com</span></a>
+<a href="https://cocacolabottlingcoconsolidated.gcs-web.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Investor site<span class="url">https://cocacolabottlingcoconsolidated.gcs-web.com</span></a>
+<a href="https://www.coca-colacompany.com" rel="noopener" target="_blank"><span class="kind">Brand owner</span>The Coca-Cola Company<span class="url">https://www.coca-colacompany.com</span></a>
+</div>
+</div>
+<div class="card">
+<h2>Contacts (official)</h2>
+<div class="contact-grid">
+<div>
+<strong>Company</strong>
+          Coca-Cola Consolidated, Inc.<br/>
+          Charlotte, NC headquarters
+        </div>
+<div>
+<strong>Investor Relations</strong>
+<a href="https://cocacolabottlingcoconsolidated.gcs-web.com">cocacolabottlingcoconsolidated.gcs-web.com</a>
+</div>
+</div>
+</div>
+<div class="footer">Sources: Coca-Cola Consolidated 2024 results/annual report; Charlotte Observer plant coverage.</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="gm">
+<!-- General Motors -->
+<div class="wrap">
+<nav><a href="#auto">← Automotive companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>General Motors</h1>
+<p class="subtitle">Largest traditional US automaker by 2024 revenue. Builds cars, trucks, and EVs in US plants.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Total revenue 2024</div><div class="value">$187.4B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">Automotive revenue</div><div class="value">$171.6B</div><div class="note">2024</div></div>
+<div class="stat"><div class="label">US footprint</div><div class="value">50+ sites</div><div class="note">Assembly &amp; parts in 19 states</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> 300 Renaissance Center, Detroit, MI 48265</li>
+<li><strong>Phone:</strong> (313) 667-1500</li>
+<li><strong>Website:</strong> <a href="https://www.gm.com">gm.com</a></li>
+</ul>
+</div>
+<div class="card">
+<h2>Current factory process (how GM plants work)</h2>
+<ol>
+<li><strong>Stamping</strong> — steel coils pressed into body panels</li>
+<li><strong>Body shop</strong> — robots weld panels into body-in-white (hundreds of robots; Fanuc common)</li>
+<li><strong>Paint</strong> — clean, coat, bake</li>
+<li><strong>General assembly</strong> — install powertrain, interiors, glass, wheels (more human labor)</li>
+<li><strong>Quality / ship</strong> — test and send to dealers</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Important:</strong> OEM body welding is already robot-heavy. Highest-potential DHLabs sales are at <em>general assembly helpers, parts packing, and supplier plants feeding GM</em> — highlighted below.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Fairfax Assembly &amp; Stamping — Kansas City, KS</h3>
+<div class="loc">3201 Fairfax Trafficway, Kansas City, KS 66115 · Bolt EV prep</div>
+<p>Stamping + body/assembly. Body shop already has hundreds of Fanuc weld robots. General assembly and material staging still have more human labor.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Stamping blank / panel machine tending</strong> — load/unload presses where not fully automated.
+              <span class="why">Why: arm-native task; safer than body-shop weld (already saturated).</span></li>
+<li><strong>Parts racking / kitting for general assembly</strong> — stage components for the line.
+              <span class="why">Why: GA still labor-heavy; kitting cells are sellable vs replacing weld robots.</span></li>
+<li><strong>Supplier EOL packing of parts into Fairfax</strong> (sell to Tier-1s feeding this plant).
+              <span class="why">Why: better beachhead than selling into OEM body shop; high multi-supplier revenue.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Factory ZERO — Detroit-Hamtramck, MI</h3>
+<div class="loc">2500 East Grand Blvd, Detroit · Hummer EV, Silverado EV, Sierra EV, Escalade IQ</div>
+<p>Dedicated EV assembly plant.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Battery module / pack component handling</strong> (where humans still lift/place subassemblies).
+              <span class="why">Why: EV plants add new heavy repetitive handling; high CapEx willingness.</span></li>
+<li><strong>Parts packing / unpacking for GA</strong>.
+              <span class="why">Why: avoid competing with installed weld automation.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Fort Wayne Assembly — Roanoke, IN</h3>
+<div class="loc">12200 Lafayette Center Rd · Silverado / Sierra light-duty</div>
+<p>High-volume truck assembly.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Interior / chassis component pick-and-place helpers</strong> in GA where ergonomics is poor.
+              <span class="why">Why: trucks = heavy parts; ergonomics ROI is real.</span></li>
+<li><strong>Supplier part packing</strong> feeding Fort Wayne (Tier-1 beachhead).
+              <span class="why">Why: highest probability first sale near this plant.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Spring Hill Manufacturing — TN</h3>
+<div class="loc">100 Saturn Parkway · Cadillac SUVs/EVs · battery JV nearby</div>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Battery-related machine tending / module handling</strong> around JV &amp; vehicle integration.
+              <span class="why">Why: new process = less incumbent robot lock-in than classic body shop.</span></li>
+<li><strong>Parts kitting / packing</strong> for assembly.
+              <span class="why">Why: scalable arm cell across Cadillac lines.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Flint Assembly — Flint, MI</h3>
+<div class="loc">3100 Van Slyke Rd · HD Silverado / Sierra</div>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Heavy-part handling / machine tending</strong> for HD truck components.
+              <span class="why">Why: heavier than light-duty — stronger ergonomics / injury ROI.</span></li>
+<li><strong>Supplier packing cells</strong> feeding Flint.
+              <span class="why">Why: sell around the OEM, not into saturated weld.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / websites / contacts</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=HpTq9XRGzh8" rel="noopener" target="_blank"><span class="kind">YouTube</span>Fairfax EV factory tour — stamping + welding<span class="url">youtube.com/watch?v=HpTq9XRGzh8</span></a>
+<a href="https://www.gm.com/company/us-operations" rel="noopener" target="_blank"><span class="kind">Website</span>GM US operations plant list<span class="url">gm.com/company/us-operations</span></a>
+<a href="https://investor.gm.com" rel="noopener" target="_blank"><span class="kind">Investors</span>GM Investor Relations<span class="url">investor.gm.com</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>HQ</strong>300 Renaissance Center, Detroit, MI 48265<br/>(313) 667-1500</div>
+<div><strong>Investor Relations</strong>Ashish Kohli · 847-964-3459 · ashish.kohli@gm.com</div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="ford">
+<!-- Ford -->
+<div class="wrap">
+<nav><a href="#auto">← Automotive companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>Ford Motor Company</h1>
+<p class="subtitle">Major US automaker. F-Series trucks, Mustang, SUVs, and EVs assembled in America.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Total revenue 2024</div><div class="value">$185.0B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">US revenue 2024</div><div class="value">$125.0B</div><div class="note">Where-sold basis</div></div>
+<div class="stat"><div class="label">US vehicles assembled</div><div class="value">~2.1M</div><div class="note">2024 company facts</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> One American Road, Dearborn, MI 48126</li>
+<li><strong>Phone:</strong> 313-322-3000</li>
+<li><strong>Website:</strong> <a href="https://www.ford.com">ford.com</a></li>
+<li>~57,000 hourly US manufacturing workers (company facts)</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current factory process</h2>
+<ol>
+<li>Stamp body panels</li>
+<li>Weld body (highly robotic)</li>
+<li>Paint</li>
+<li>Final assembly (engine/battery, interior, glass, wheels)</li>
+<li>Quality check and ship</li>
+</ol>
+<p>Ford also runs engine, transmission, casting, and stamping plants that feed assembly plants.</p>
+</div>
+<div class="callout">
+<strong>Priority:</strong> do not chase body-shop weld replacement. Highlighted use cases = GA helpers, packing, and Tier-1 suppliers feeding these plants.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Dearborn Truck Plant — Dearborn, MI</h3>
+<div class="loc">F-150 / Raptor · ~5,000 employees · very high volume</div>
+<p>Process: truck body + chassis assembly for F-150.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Heavy truck-part kitting / racking</strong> for general assembly.
+              <span class="why">Why: F-150 volume = huge continuous material flow; ergonomics ROI.</span></li>
+<li><strong>Supplier part packing</strong> into Dearborn (Tier-1 beachhead).
+              <span class="why">Why: best first-dollar path near America’s highest-volume truck plant.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Kentucky Truck Plant — Louisville, KY</h3>
+<div class="loc">Super Duty F-250–F-550, Expedition, Navigator · ~9k employees</div>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>HD part handling / machine tending</strong> for Super Duty components.
+              <span class="why">Why: heavier parts than F-150 — stronger injury/payback case.</span></li>
+<li><strong>EOL packing at suppliers</strong> feeding Louisville.
+              <span class="why">Why: multi-supplier revenue around one mega plant.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Kansas City Assembly — Claycomo, MO</h3>
+<div class="loc">Transit / E-Transit / F-150 · ~9k employees</div>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Van/truck component packing &amp; kitting</strong>.
+              <span class="why">Why: mixed models (Transit + F-150) increase manual staging labor.</span></li>
+<li><strong>Machine tending</strong> in nearby Ford stamping/engine feeders.
+              <span class="why">Why: classic arm sale outside saturated body weld.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Flat Rock Assembly — Flat Rock, MI</h3>
+<div class="loc">Mustang</div>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Parts packing / machine tending</strong> at Flat Rock suppliers.
+              <span class="why">Why: lower volume than trucks but cleaner first pilot than body shop.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Michigan Assembly — Wayne, MI</h3>
+<div class="loc">Ranger, Bronco</div>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>GA kitting / supplier packing</strong> for Ranger &amp; Bronco lines.
+              <span class="why">Why: growing SUV/truck mix; same cell pattern as Dearborn suppliers.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>YouTube / websites / contacts</h2>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=Wedcx0Z749M" rel="noopener" target="_blank"><span class="kind">YouTube</span>US car factory production example<span class="url">youtube.com/watch?v=Wedcx0Z749M</span></a>
+<a href="https://www.fromtheroad.ford.com/us/en/ford-global-manufacturing-locations" rel="noopener" target="_blank"><span class="kind">Website</span>Ford manufacturing locations<span class="url">fromtheroad.ford.com</span></a>
+<a href="https://shareholder.ford.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Ford shareholder / IR<span class="url">shareholder.ford.com</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>HQ</strong>One American Road, Dearborn, MI 48126<br/>313-322-3000</div>
+<div><strong>Investors</strong><a href="https://shareholder.ford.com">shareholder.ford.com</a></div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="tesla">
+<!-- Tesla -->
+<div class="wrap">
+<nav><a href="#auto">← Automotive companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>Tesla</h1>
+<p class="subtitle">US EV manufacturer with major factories in California, Texas, Nevada, and New York.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Total revenue 2024</div><div class="value">$97.7B</div><div class="note">Company 10-K</div></div>
+<div class="stat"><div class="label">Automotive revenue</div><div class="value">$77.1B</div><div class="note">2024</div></div>
+<div class="stat"><div class="label">Vehicles produced 2024</div><div class="value">~1.77M</div><div class="note">Global production</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>US manufacturing:</strong> California, Texas, Nevada, New York</li>
+<li><strong>Website:</strong> <a href="https://www.tesla.com">tesla.com</a> · IR: <a href="https://ir.tesla.com">ir.tesla.com</a></li>
+<li><strong>Products:</strong> Model S/3/X/Y, Cybertruck, energy storage, battery cells</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current factory process</h2>
+<ol>
+<li>Stamp / form body parts</li>
+<li>Body weld / structural assembly (high automation)</li>
+<li>Paint</li>
+<li>Battery / drive-unit integration</li>
+<li>Final assembly and test</li>
+<li>At Giga Texas: also manufacture 4680 battery cells for vehicles</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Reality check:</strong> Tesla is already heavily automated. Highest-potential revenue is usually at <em>suppliers feeding these factories</em>, not replacing Tesla’s own weld/paint robots.
+    </div>
+<div class="card">
+<h2>Named US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Fremont Factory — California</h3>
+<div class="loc">Model S/X (~100k) · Model 3/Y (&gt;550k)</div>
+<p>High-volume vehicle plant; motors/powertrain historically on site.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Supplier CNC machine tending</strong> for parts shipped into Fremont.
+              <span class="why">Why: Tesla OEM hard to penetrate; suppliers still manual-tend many cells.</span></li>
+<li><strong>Supplier packing / kitting</strong> of components to Fremont.
+              <span class="why">Why: high volume Model 3/Y feed — packing cells scale.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Gigafactory Texas — Austin, TX</h3>
+<div class="loc">Model Y · Cybertruck · 4680 cells on site</div>
+<p>Vehicle assembly + battery cell manufacturing.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Battery material / tray handling at suppliers or secondary cells</strong> (not primary Tesla cell process).
+              <span class="why">Why: battery boom creates supplier handling demand without fighting Tesla’s core automation.</span></li>
+<li><strong>Parts packing for Cybertruck / Model Y suppliers</strong>.
+              <span class="why">Why: new product = new supplier lines still being staffed manually.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Nevada / New York</h3>
+<div class="loc">Battery, energy, related manufacturing</div>
+<p>Supports vehicle and energy products.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Energy product packing / machine tending</strong> at Tesla suppliers and peripheral cells.
+              <span class="why">Why: energy volume growing; packing/tending easier entry than Gigafactory core.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.tesla.com/manufacturing" rel="noopener" target="_blank"><span class="kind">Website</span>Tesla manufacturing overview<span class="url">tesla.com/manufacturing</span></a>
+<a href="https://ir.tesla.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Tesla IR<span class="url">ir.tesla.com</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>Investor Relations</strong><a href="https://ir.tesla.com">ir.tesla.com</a> (use official IR contact channels)</div>
+<div><strong>Company</strong><a href="https://www.tesla.com">tesla.com</a></div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="magna">
+<!-- Magna -->
+<div class="wrap">
+<nav><a href="#auto">← Automotive companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span> <span class="badge">Tier-1 supplier</span></p>
+<h1>Magna International (US operations)</h1>
+<p class="subtitle">Large automotive supplier. Makes seats, body/chassis, exteriors, powertrain parts for OEMs. Better DHLabs beachhead than OEM body shops.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Global sales 2024</div><div class="value">$42.8B</div><div class="note">Company reported</div></div>
+<div class="stat"><div class="label">United States sales</div><div class="value">$10.9B</div><div class="note">2024 external sales</div></div>
+<div class="stat"><div class="label">US manufacturing plants</div><div class="value">57</div><div class="note">~24,200 US employees</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<p>Magna supplies body, chassis, exterior, seating, powertrain, electronics, mirrors, lighting, and roof systems. It also does complete vehicle engineering/contract manufacturing.</p>
+<ul>
+<li><strong>Website:</strong> <a href="https://www.magna.com">magna.com</a></li>
+<li><strong>US presence:</strong> 57 manufacturing/assembly plants</li>
+</ul>
+</div>
+<div class="callout">
+<strong>Best automotive beachhead:</strong> Tier-1 plants like Magna — mold tending, foam handling, packing — are higher-potential than OEM body shops.
+    </div>
+<div class="card">
+<h2>Example US factories + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Magna DexSys — Lansing, MI</h3>
+<div class="loc">5589 W. Mount Hope Highway, Lansing · bumper fascia for GM</div>
+<p><strong>Process:</strong></p>
+<ol>
+<li>Injection mold TPO bumpers (2200–4000 ton presses)</li>
+<li>Wash / prep</li>
+<li>Robotic spray paint</li>
+<li>Dry in ovens</li>
+<li>Inspect / finish</li>
+<li>Ship to OEM plants</li>
+</ol>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Injection mold tending / part extract</strong> — unload bumpers from presses.
+              <span class="why">Why: classic high-volume arm sale; heat/cycle labor; Magna has 57 US plants to scale into.</span></li>
+<li><strong>Rack / pack finished fascias</strong> for OEM ship.
+              <span class="why">Why: EOL packing after paint — flexible arm vs fixed conveyor only.</span></li>
+<li><strong>Post-paint inspect assist / handling</strong> between stations.
+              <span class="why">Why: reduces damage and manual lifts of large plastic parts.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Magna Seating — Auburn Hills, MI</h3>
+<div class="loc">1700 Brown Road, Auburn Hills</div>
+<p><strong>Process:</strong> mold polyurethane foam seat cushions on carousel → demold (often manual) → repair/adhesive → assemble into seat systems.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Foam demold / pick-and-place</strong> from carousel molds.
+              <span class="why">Why: often still manual; repetitive, hot, high cycle — excellent arm + gripper case.</span></li>
+<li><strong>Seat component packing / kitting</strong> to OEM lines.
+              <span class="why">Why: seating is continuous JIT feed; packing cells pay quickly.</span></li>
+<li><strong>Machine tending</strong> for stamped/machined seat structures at other Magna sites.
+              <span class="why">Why: same Magna account, different process — land-and-expand.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.magna.com" rel="noopener" target="_blank"><span class="kind">Company</span>Magna<span class="url">magna.com</span></a>
+<a href="https://www.magna.com/company/company-information/global-reach/north-america" rel="noopener" target="_blank"><span class="kind">Website</span>North America footprint<span class="url">magna.com</span></a>
+<a href="https://www.magna.com/company/investors" rel="noopener" target="_blank"><span class="kind">Investors</span>Magna Investors<span class="url">magna.com/company/investors</span></a>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="pcc">
+<!-- Precision Castparts -->
+<div class="wrap">
+<nav><a href="#metal">← Metal / CNC companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>Precision Castparts Corp. (PCC)</h1>
+<p class="subtitle">Berkshire Hathaway metals &amp; aerospace components company. Investment castings, forgings, fasteners for aero engines and industrial gas turbines.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Annual revenue</div><div class="value">~$10.4B</div><div class="note">Berkshire Hathaway reporting</div></div>
+<div class="stat"><div class="label">Owner</div><div class="value">Berkshire</div><div class="note">Wholly owned subsidiary</div></div>
+<div class="stat"><div class="label">US footprint</div><div class="value">Many plants</div><div class="note">Oregon HQ + US forging/casting sites</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> Portland, Oregon area</li>
+<li><strong>Website:</strong> <a href="https://www.precast.com">precast.com</a></li>
+<li><strong>Segments:</strong> Investment Cast Products, Forged Products, Airframe Products</li>
+<li>Makes complex metal parts that feed aerospace OEMs and energy customers</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current factory process</h2>
+<ol>
+<li><strong>Wax pattern</strong> — build wax models of the part</li>
+<li><strong>Shell</strong> — coat patterns in ceramic slurry and dry</li>
+<li><strong>Dewax / fire</strong> — remove wax; fire ceramic mold</li>
+<li><strong>Pour metal</strong> — pour molten alloy into mold</li>
+<li><strong>Knockout / cut</strong> — remove casting from shell</li>
+<li><strong>CNC finish</strong> — machine critical surfaces to tight tolerances</li>
+<li><strong>Inspect / ship</strong> — NDT, dimensional check, pack</li>
+</ol>
+<p>Forging plants follow a parallel path: heat billet → forge press → heat treat → machine → inspect.</p>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> highest-potential arm use cases for casting vs forging plants (~$10.4B scale).
+    </div>
+<div class="card">
+<h2>Named / typical US plant work + high-potential use cases</h2>
+<div class="factory-box">
+<h3>Investment casting plants (US)</h3>
+<div class="loc">Multiple US casting foundries under PCC · aerospace-grade alloys</div>
+<p>Process: wax → ceramic shell → pour → knockout → CNC finish → NDT → pack.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>CNC machine tending</strong> — load/unload finish-machining cells.
+              <span class="why">Why: high-mix aerospace parts still often hand-tended; classic arm + gripper sale.</span></li>
+<li><strong>Deburr / grind assist</strong> (qualified cells only).
+              <span class="why">Why: dirty, repetitive, skilled-labor shortage; high willingness to pay.</span></li>
+<li><strong>Finished-part packing</strong> for aerospace customers.
+              <span class="why">Why: careful but repetitive packaging; easier compliance path than process changes.</span></li>
+</ol>
+</div>
+</div>
+<div class="factory-box">
+<h3>Forging / fastener plants (US)</h3>
+<div class="loc">Forged Products / Airframe Products groups</div>
+<p>Hot forging → heat treat → machine → inspect → ship; fasteners for airframes/engines.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Forge / press machine tending</strong> — hot billet / part handling where safe.
+              <span class="why">Why: hazardous heat + heavy lifts = strong safety ROI.</span></li>
+<li><strong>CNC tending after forge</strong> and <strong>part packing</strong>.
+              <span class="why">Why: same PCC account can buy multiple cells across forge sites.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.precast.com" rel="noopener" target="_blank"><span class="kind">Company</span>Precision Castparts<span class="url">precast.com</span></a>
+<a href="https://www.berkshirehathaway.com" rel="noopener" target="_blank"><span class="kind">Owner</span>Berkshire Hathaway reports<span class="url">berkshirehathaway.com</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>Company site</strong><a href="https://www.precast.com">precast.com</a> — use official contact / careers / plant pages</div>
+<div><strong>Parent reporting</strong>Berkshire annual reports list PCC segment revenue</div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="ryerson">
+<!-- Ryerson -->
+<div class="wrap">
+<nav><a href="#metal">← Metal / CNC companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>Ryerson Holding Corporation</h1>
+<p class="subtitle">Large US metal service center. Buys mill metal, then cuts / processes / distributes to manufacturers.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Net sales</div><div class="value">~$4.6B</div><div class="note">Recent annual range</div></div>
+<div class="stat"><div class="label">Business type</div><div class="value">Service center</div><div class="note">Carbon, stainless, aluminum</div></div>
+<div class="stat"><div class="label">US network</div><div class="value">Many locations</div><div class="note">Processing + distribution</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> Chicago, IL</li>
+<li><strong>Website:</strong> <a href="https://www.ryerson.com">ryerson.com</a></li>
+<li><strong>IR:</strong> <a href="https://ir.ryerson.com">ir.ryerson.com</a></li>
+<li>Serves fabrication, machinery, transportation, and industrial OEMs</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current processing (what service centers do)</h2>
+<ol>
+<li><strong>Receive mill metal</strong> — plate, sheet, bar, tube, coil</li>
+<li><strong>Cut / process</strong> — plate saw, laser, plasma, waterjet, blanking, shearing</li>
+<li><strong>Value-add</strong> — leveling, forming, machining in some locations</li>
+<li><strong>Stage &amp; pack</strong> — bundle, band, label</li>
+<li><strong>Ship</strong> — just-in-time to customer plants</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential arm use cases for metal service-center processing (~$4.6B).
+    </div>
+<div class="card">
+<h2>Named / typical US operations + high-potential use cases</h2>
+<div class="factory-box">
+<h3>US processing / distribution centers</h3>
+<div class="loc">Network across major industrial markets · carbon, stainless, aluminum</div>
+<p>Process: inbound mill metal → cut (saw/laser/plasma/waterjet) → value-add → band/label → ship JIT.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Plate / sheet load-unload</strong> between saws, lasers, and plasma tables.
+              <span class="why">Why: heavy, repetitive, injury-prone; arm fit is clear; many US sites to replicate.</span></li>
+<li><strong>Cut-part sorting + palletizing / bundling</strong>.
+              <span class="why">Why: high-mix orders still hand-staged; packing cell = high revenue per center.</span></li>
+<li><strong>Secondary CNC / machining cell tending</strong> where Ryerson adds value-add.
+              <span class="why">Why: classic machine-tending sale on top of cutting automation.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.ryerson.com" rel="noopener" target="_blank"><span class="kind">Company</span>Ryerson<span class="url">ryerson.com</span></a>
+<a href="https://ir.ryerson.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Ryerson IR<span class="url">ir.ryerson.com</span></a>
+<a href="https://www.youtube.com/@RyersonHolding" rel="noopener" target="_blank"><span class="kind">YouTube</span>Ryerson Holding channel<span class="url">youtube.com/@RyersonHolding</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>HQ / Company</strong><a href="https://www.ryerson.com">ryerson.com</a> — contact / locations pages</div>
+<div><strong>Investor Relations</strong><a href="https://ir.ryerson.com">ir.ryerson.com</a></div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="oneal">
+<!-- O'Neal Industries -->
+<div class="wrap">
+<nav><a href="#metal">← Metal / CNC companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>O'Neal Industries</h1>
+<p class="subtitle">Large privately held US metals company family — distribution, processing, and related industrial metal businesses.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Revenue scale</div><div class="value">~$3.4B</div><div class="note">Published estimates / rankings</div></div>
+<div class="stat"><div class="label">Ownership</div><div class="value">Private</div><div class="note">Family-owned group</div></div>
+<div class="stat"><div class="label">Business</div><div class="value">Metals</div><div class="note">Distribution + processing</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> Birmingham, AL area (O'Neal group)</li>
+<li><strong>Website:</strong> <a href="https://www.onealind.com">onealind.com</a></li>
+<li>Includes metals distribution / processing businesses serving fabricators and manufacturers</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current processing</h2>
+<ol>
+<li>Buy mill / primary metal products</li>
+<li>Store in service-center inventory</li>
+<li>Cut, process, or kit to customer print / order</li>
+<li>Quality check, band, label</li>
+<li>Deliver to fabrication and OEM plants</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential arm use cases for O’Neal metals processing (~$3.4B private group).
+    </div>
+<div class="card">
+<h2>Named / typical US operations + high-potential use cases</h2>
+<div class="factory-box">
+<h3>US metals distribution &amp; processing sites (incl. OMS plants)</h3>
+<div class="loc">Multiple affiliates · laser/plasma cut, form, weld, CNC · ~10 OMS plants cited in research</div>
+<p>Process: inbound plate/bar/sheet → cut / form / weld / machine → kit → ship to fabricators/OEMs.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Heavy plate load-unload</strong> for laser/plasma tables.
+              <span class="why">Why: core OMS process; heavy lifts; multi-plant rollout.</span></li>
+<li><strong>CNC machine tending</strong> after cut/form.
+              <span class="why">Why: arm-native; high mix still often manual.</span></li>
+<li><strong>Kit sorting + palletizing</strong> of finished cut kits.
+              <span class="why">Why: packing is where labor stays after cutting machines are installed.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.onealind.com" rel="noopener" target="_blank"><span class="kind">Company</span>O'Neal Industries<span class="url">onealind.com</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>Company</strong><a href="https://www.onealind.com">onealind.com</a> — use official contact form / location pages</div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="berry">
+<!-- Berry Global -->
+<div class="wrap">
+<nav><a href="#plastics">← Plastics / Rubber companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>Berry Global</h1>
+<p class="subtitle">Large US plastics packaging manufacturer — containers, closures, films, and related plastic products.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Revenue</div><div class="value">~$12.3B</div><div class="note">Recent company scale</div></div>
+<div class="stat"><div class="label">HQ</div><div class="value">Evansville, IN</div><div class="note">US public company roots</div></div>
+<div class="stat"><div class="label">Process focus</div><div class="value">Injection / blow</div><div class="note">High-volume plastics</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> Evansville, Indiana</li>
+<li><strong>Website:</strong> <a href="https://www.berryglobal.com">berryglobal.com</a></li>
+<li>Makes rigid and flexible plastic packaging for consumer goods, healthcare, and industrial customers</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current factory process</h2>
+<ol>
+<li><strong>Resin handling</strong> — receive / dry / feed plastic resin</li>
+<li><strong>Mold</strong> — injection mold or blow mold parts (containers, closures, components)</li>
+<li><strong>Demold / cool</strong> — extract parts from molds</li>
+<li><strong>Secondary ops</strong> — trim, print, assemble if needed</li>
+<li><strong>Pack</strong> — bag / case / palletize for shipping</li>
+<li><strong>Ship</strong> — to CPG and industrial customers</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential arm use cases for Berry molding plants (~$12.3B packaging).
+    </div>
+<div class="card">
+<h2>Named / typical US plants + high-potential use cases</h2>
+<div class="factory-box">
+<h3>US molding plants (multiple states)</h3>
+<div class="loc">Network of Berry packaging facilities · injection / blow mold</div>
+<p>Process: resin → mold → demold/cool → trim/print/assemble → bag/case → palletize → ship.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Mold tending / part extract</strong> from injection or blow molds.
+              <span class="why">Why: high cycle rate, heat, repetition — top plastics arm sale; many US plants to clone.</span></li>
+<li><strong>Case packing</strong> of containers/closures.
+              <span class="why">Why: high SKU packaging still uses people at secondary pack.</span></li>
+<li><strong>Palletizing</strong> finished cases.
+              <span class="why">Why: standard high-ROI EOL cell across Berry’s network.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.berryglobal.com" rel="noopener" target="_blank"><span class="kind">Company</span>Berry Global<span class="url">berryglobal.com</span></a>
+<a href="https://ir.berryglobal.com" rel="noopener" target="_blank"><span class="kind">Investors</span>Berry IR<span class="url">ir.berryglobal.com</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>HQ</strong>Evansville, IN · <a href="https://www.berryglobal.com">berryglobal.com</a></div>
+<div><strong>Investor Relations</strong><a href="https://ir.berryglobal.com">ir.berryglobal.com</a></div>
+</div>
+</div>
+</div>
+</section>
+<hr class="share-divider" />
+<section class="share-section" id="goodyear">
+<!-- Goodyear -->
+<div class="wrap">
+<nav><a href="#plastics">← Plastics / Rubber companies</a></nav>
+<p style="margin-top:18px"><span class="badge">Company detail</span></p>
+<h1>The Goodyear Tire &amp; Rubber Company</h1>
+<p class="subtitle">Major US tire manufacturer. Rubber compounding, tire building, curing, and finishing in US plants.</p>
+<div class="hero-stats">
+<div class="stat"><div class="label">Company scale</div><div class="value">Large US tire OEM</div><div class="note">Public company</div></div>
+<div class="stat"><div class="label">HQ</div><div class="value">Akron, OH</div><div class="note">Historic US tire HQ</div></div>
+<div class="stat"><div class="label">Process</div><div class="value">Tire build</div><div class="note">Compound → build → cure</div></div>
+</div>
+<div class="card">
+<h2>Company information</h2>
+<ul>
+<li><strong>HQ:</strong> Akron, Ohio</li>
+<li><strong>Website:</strong> <a href="https://www.goodyear.com">goodyear.com</a></li>
+<li><strong>IR:</strong> <a href="https://corporate.goodyear.com/us/en/investors.html">corporate.goodyear.com investors</a></li>
+<li>Makes passenger, commercial, and specialty tires</li>
+</ul>
+</div>
+<div class="card">
+<h2>Current factory process</h2>
+<ol>
+<li><strong>Compound</strong> — mix rubber with chemicals / fillers</li>
+<li><strong>Component prep</strong> — extrude tread, calender fabric/steel</li>
+<li><strong>Tire building</strong> — assemble green tire on building machine</li>
+<li><strong>Cure</strong> — vulcanize in mold / press</li>
+<li><strong>Finish / inspect</strong> — trim, balance check, quality</li>
+<li><strong>Pack / ship</strong> — warehouse and distribute</li>
+</ol>
+</div>
+<div class="callout">
+<strong>Factory cards below:</strong> high-potential arm use cases for Goodyear tire plants (Akron HQ, US manufacturing network).
+    </div>
+<div class="card">
+<h2>Named / typical US plants + high-potential use cases</h2>
+<div class="factory-box">
+<h3>US tire manufacturing plants</h3>
+<div class="loc">Multiple Goodyear US facilities</div>
+<p>Process: compound → component prep → tire build → cure → finish/inspect → pack → warehouse.</p>
+<div class="usecase-block high">
+<div class="uc-label">
+<strong>High-potential use cases</strong>
+<span class="uc-tag">High potential</span>
+<span class="uc-tag revenue">High revenue</span>
+<span class="uc-tag arm">Robotic arm</span>
+</div>
+<ol>
+<li><strong>Finished tire packing / palletizing</strong>.
+              <span class="why">Why: heavy, repetitive EOL work; clearest high-revenue arm sale in tire plants.</span></li>
+<li><strong>Material handling between build/cure cells</strong> (where not already conveyorized).
+              <span class="why">Why: green tires / components still moved by people in many layouts.</span></li>
+<li><strong>Component-prep machine tending</strong> (extrude/calendar feed) where feasible.
+              <span class="why">Why: secondary sale after palletizing beachhead.</span></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Websites / contacts</h2>
+<div class="links">
+<a href="https://www.goodyear.com" rel="noopener" target="_blank"><span class="kind">Company</span>Goodyear<span class="url">goodyear.com</span></a>
+<a href="https://corporate.goodyear.com/us/en/investors.html" rel="noopener" target="_blank"><span class="kind">Investors</span>Goodyear Investors<span class="url">corporate.goodyear.com</span></a>
+<a href="https://www.youtube.com/@Goodyear" rel="noopener" target="_blank"><span class="kind">YouTube</span>Goodyear channel<span class="url">youtube.com/@Goodyear</span></a>
+</div>
+<div class="contact-grid">
+<div><strong>HQ</strong>Akron, OH · <a href="https://www.goodyear.com">goodyear.com</a></div>
+<div><strong>Investor Relations</strong><a href="https://corporate.goodyear.com/us/en/investors.html">corporate.goodyear.com</a></div>
+</div>
+</div>
+</div>
+</section>
+</body></html>

@@ -3,98 +3,136 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Food &amp; Beverage Companies — DHLabs</title>
+  <title>Food & Beverage Companies — DHLabs</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="wrap">
     <nav><a href="index.html">← All industries</a></nav>
-    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Food &amp; Beverage</span></p>
-    <h1>Food &amp; Beverage Companies</h1>
-    <p class="subtitle">Click a company card to open factories, process steps, revenue, websites, YouTube, and contacts.</p>
-
-    <div class="hero-stats">
-      <div class="stat">
-        <div class="label">US food industry</div>
-        <div class="value">$1.04T</div>
-        <div class="note">Factory shipments 2022</div>
-      </div>
-      <div class="stat">
-        <div class="label">US beverage industry</div>
-        <div class="value">$124B</div>
-        <div class="note">Factory shipments 2022</div>
-      </div>
-      <div class="stat">
-        <div class="label">Companies below</div>
-        <div class="value">6 large</div>
-        <div class="note">High-turnover US targets</div>
-      </div>
-    </div>
-
+    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Food & Beverage</span></p>
+    <h1>Food & Beverage Companies</h1>
+    <p class="subtitle">Large + medium US food/beverage manufacturers with packing / palletizing robotics potential. Filter by revenue.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">US food shipments 2024</div><div class="value">~$1.05T</div><div class="note">Census AIES NAICS 311 · FACT</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">9</div><div class="note">6 large kept · 3 medium added</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">EOL packing</div><div class="note">Bag/case pack · palletize</div></div></div>
+    
     <div class="callout">
-      These are large US companies with real factories. Open each card to see the <strong>exact process</strong> inside their plants — that is what we use to build robotics use cases.
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
+
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/pepsico-frito-lay.html">
-        <div class="top">
-          <h3>1. PepsiCo / Frito-Lay</h3>
-          <div class="income">$91.9B</div>
-        </div>
-        <div class="meta">Total PepsiCo net revenue 2024 · Frito-Lay North America $24.8B · Pepsi beverages North America $27.8B<br/>Snacks + beverages · Many US chip/beverage plants</div>
-        <div class="cta">Open company → factories, process, contacts</div>
-      </a>
 
-      <a class="company-card" href="companies/tyson.html">
-        <div class="top">
-          <h3>2. Tyson Foods</h3>
-          <div class="income">$53.3B</div>
+      <a class="company-card" href="companies/pepsico-frito-lay.html" data-name="PepsiCo / Frito-Lay" data-revenue="91.9" data-tier="large">
+        <div class="top"><h3>1. PepsiCo / Frito-Lay</h3><div class="income">$91.9B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net revenue $91.854B · FLNA $24.755B · PBNA $27.769B (PepsiCo 10-K)<br/>Snack packing / palletizing
         </div>
-        <div class="meta">Fiscal 2024 sales · Beef $20.5B · Chicken $16.4B · Prepared Foods $9.9B<br/>Meat &amp; poultry processing across the US</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-
-      <a class="company-card" href="companies/jbs-usa.html">
-        <div class="top">
-          <h3>3. JBS USA</h3>
-          <div class="income">Very large</div>
+      <a class="company-card" href="companies/tyson.html" data-name="Tyson Foods" data-revenue="53.3" data-tier="large">
+        <div class="top"><h3>2. Tyson Foods</h3><div class="income">$53.3B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 sales $53.309B · Beef $20.479B · Chicken $16.425B (Tyson 10-K)<br/>Tray pack · cold palletizing
         </div>
-        <div class="meta">#1 US beef · #2 pork · #2 poultry (Pilgrim’s) · HQ Greeley, CO<br/>Major protein plants nationwide</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-
-      <a class="company-card" href="companies/kraft-heinz.html">
-        <div class="top">
-          <h3>4. Kraft Heinz</h3>
-          <div class="income">$25.8B</div>
+      <a class="company-card" href="companies/jbs-usa.html" data-name="JBS USA" data-revenue="50" data-tier="large">
+        <div class="top"><h3>3. JBS USA</h3><div class="income">Very large</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          Top-tier US beef/pork/poultry processor (Pilgrim’s)<br/>Tray/case pack · cold palletizing
         </div>
-        <div class="meta">2024 net sales · North America $19.5B · ~30 US manufacturing plants<br/>Ketchup, sauces, packaged foods</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-
-      <a class="company-card" href="companies/general-mills.html">
-        <div class="top">
-          <h3>5. General Mills</h3>
-          <div class="income">$19.9B</div>
+      <a class="company-card" href="companies/kraft-heinz.html" data-name="Kraft Heinz" data-revenue="25.8" data-tier="large">
+        <div class="top"><h3>4. Kraft Heinz</h3><div class="income">$25.8B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales · ~30 US plants<br/>Sauce bottle case pack · palletize
         </div>
-        <div class="meta">Fiscal 2024 net sales · 26 US production plants<br/>Cereal, snacks, baking, pet food, foodservice</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-
-      <a class="company-card" href="companies/coca-cola-consolidated.html">
-        <div class="top">
-          <h3>6. Coca-Cola Consolidated</h3>
-          <div class="income">$6.9B</div>
+      <a class="company-card" href="companies/general-mills.html" data-name="General Mills" data-revenue="19.9" data-tier="large">
+        <div class="top"><h3>5. General Mills</h3><div class="income">$19.9B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 net sales · 26 US plants<br/>Carton/case pack · palletize
         </div>
-        <div class="meta">2024 net sales · Largest US Coca-Cola bottler · 11 manufacturing plants<br/>Bottle/can filling, pack, distribute</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/coca-cola-consolidated.html" data-name="Coca-Cola Consolidated" data-revenue="6.9" data-tier="large">
+        <div class="top"><h3>6. Coca-Cola Consolidated</h3><div class="income">$6.9B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales · 11 US plants<br/>Secondary pack · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/flowers-foods.html" data-name="Flowers Foods" data-revenue="5.103" data-tier="medium">
+        <div class="top"><h3>7. Flowers Foods</h3><div class="income">$5.10B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales $5.103B (company release) · Thomasville, GA<br/>Bakery bag/case pack · palletize — strong robotics beachhead
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/treehouse-foods.html" data-name="TreeHouse Foods" data-revenue="3.354" data-tier="medium">
+        <div class="top"><h3>8. TreeHouse Foods</h3><div class="income">$3.35B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $3.354B (company filings) · private-label foods<br/>High-mix pack lines — flexible arm fit
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/utz.html" data-name="Utz Brands" data-revenue="1.409" data-tier="medium">
+        <div class="top"><h3>9. Utz Brands</h3><div class="income">$1.41B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $1.409B (company filings) · US snacks<br/>Chip bag-to-case packing · palletizing
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-
-    <div class="footer">
-      Revenue figures from company filings / official releases.<br />
-      Coldloop match counts: PENDING COLDLOOP DATA
-    </div>
+    <div class="footer">Revenue FACT from company 10-K / earnings releases unless noted. Medium companies prioritized for DHLabs outreach.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

@@ -10,33 +10,102 @@
   <div class="wrap">
     <nav><a href="index.html">← All industries</a></nav>
     <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Metal / CNC</span></p>
-    <h1>Metal Fabrication &amp; CNC Companies</h1>
-    <p class="subtitle">Click a company card for factories, cutting/machining/welding process, revenue, websites, and contacts.</p>
-
-    <div class="hero-stats">
-      <div class="stat"><div class="label">US fabricated metal</div><div class="value">$466B</div><div class="note">2022 shipments</div></div>
-      <div class="stat"><div class="label">US machine shops</div><div class="value">$46B</div><div class="note">2024 shipments</div></div>
-      <div class="stat"><div class="label">Companies below</div><div class="value">3 large</div><div class="note">High-turnover fabricators</div></div>
+    <h1>Metal Fabrication & CNC Companies</h1>
+    <p class="subtitle">Service centers and specialty metals with plate handling, CNC tending, and kit palletizing demand.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">US fabricated metal</div><div class="value">~$466B</div><div class="note">Prior Census · industry scale</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">6</div><div class="note">3 large · 3 medium</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">Tend / pack</div><div class="note">Load-unload · palletize</div></div></div>
+    
+    <div class="callout">
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
+
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/precision-castparts.html">
+
+      <a class="company-card" href="companies/precision-castparts.html" data-name="Precision Castparts (Berkshire)" data-revenue="10.4" data-tier="large">
         <div class="top"><h3>1. Precision Castparts (Berkshire)</h3><div class="income">$10.4B</div></div>
-        <div class="meta">FY2024 revenue · Aerospace/defense metal components<br/>Castings, forgings, machining · HQ Lake Oswego, OR</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $10.4B (Berkshire AR) · aerospace castings/forgings<br/>CNC tend · deburr assist · pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/ryerson.html">
-        <div class="top"><h3>2. Ryerson Holding</h3><div class="income">$4.6B+</div></div>
-        <div class="meta">2024 revenue ~$4.6B (Metal Center News) · Chicago HQ<br/>Metal processing: cut, laser, weld, machine support</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+      <a class="company-card" href="companies/reliance.html" data-name="Reliance, Inc." data-revenue="13.835" data-tier="large">
+        <div class="top"><h3>2. Reliance, Inc.</h3><div class="income">$13.8B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $13.835B (company filings) · largest metals service center<br/>Plate/sheet load-unload · cut-part palletizing
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/oneal.html">
-        <div class="top"><h3>3. O’Neal Industries / OMS</h3><div class="income">$3.4B</div></div>
-        <div class="meta">2024/2025 revenue · Birmingham, AL<br/>Laser/plasma cut, form, weld, CNC machine · 10 OMS plants</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+      <a class="company-card" href="companies/ryerson.html" data-name="Ryerson Holding" data-revenue="4.599" data-tier="medium">
+        <div class="top"><h3>3. Ryerson Holding</h3><div class="income">$4.60B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $4.599B (Metal Center News / company) · Chicago<br/>Laser/saw tending · bundling · palletizing
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/oneal.html" data-name="O’Neal Industries" data-revenue="3.4" data-tier="medium">
+        <div class="top"><h3>4. O’Neal Industries</h3><div class="income">~$3.4B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag" style="color:#8a4b08">ESTIMATE</span><br/>
+          Published ranking estimate ~$3.4B · Birmingham AL metals group<br/>Laser/plasma load-unload · kit pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/worthington-steel.html" data-name="Worthington Steel" data-revenue="3.431" data-tier="medium">
+        <div class="top"><h3>5. Worthington Steel</h3><div class="income">$3.43B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 revenue ~$3.43B (company filings) · Columbus, OH<br/>Coil processing · blanking tend · pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/carpenter.html" data-name="Carpenter Technology" data-revenue="2.76" data-tier="medium">
+        <div class="top"><h3>6. Carpenter Technology</h3><div class="income">$2.76B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 specialty metals ~$2.76B (company filings) · PA mills<br/>Bar/billet handling · CNC tend · pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-    <div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+    <div class="footer">O’Neal revenue is ranking estimate; others FACT from filings / Berkshire / Metal Center News.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

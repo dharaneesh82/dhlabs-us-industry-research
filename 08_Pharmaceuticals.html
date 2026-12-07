@@ -11,39 +11,92 @@
     <nav><a href="index.html">← All industries</a></nav>
     <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Pharmaceuticals</span></p>
     <h1>Pharmaceutical Companies</h1>
-    <p class="subtitle">Click a company card for US plants, drug packaging process, revenue, and high-potential use cases. Entry is harder (FDA / validation).</p>
-
-    <div class="hero-stats">
-      <div class="stat"><div class="label">US Rx market</div><div class="value">$517B</div><div class="note">2024 reported Rx sales</div></div>
-      <div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">Highest-revenue US pharma</div></div>
-      <div class="stat"><div class="label">Best DHLabs angle</div><div class="value">Secondary pack</div><div class="note">Case / pallet · not sterile core</div></div>
+    <p class="subtitle">Mega pharma kept for scale. Best robotics entry: packaging / device makers (secondary pack), not sterile fill.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">US Rx market</div><div class="value">~$517B</div><div class="note">2024 market scale</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">5</div><div class="note">4 large Rx · 1 mid packaging</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">Secondary pack</div><div class="note">Case · pallet · devices</div></div></div>
+    
+    <div class="callout">
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
 
-    <div class="callout"><strong>Entry note:</strong> Pharma is high revenue but validation-heavy. Prioritize secondary packaging / palletizing outside sterile cores — not replacing validated primary fill lines first.</div>
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/jnj.html">
-        <div class="top"><h3>1. Johnson &amp; Johnson</h3><div class="income">$88.8B</div></div>
-        <div class="meta">2024 revenue · Innovative Medicine + MedTech<br/>Broad US manufacturing network</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+
+      <a class="company-card" href="companies/jnj.html" data-name="Johnson & Johnson" data-revenue="88.8" data-tier="large">
+        <div class="top"><h3>1. Johnson & Johnson</h3><div class="income">$88.8B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $88.821B (J&J 10-K)<br/>Secondary case pack / MedTech tend — not sterile core first
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/merck.html">
-        <div class="top"><h3>2. Merck &amp; Co.</h3><div class="income">$64.2B</div></div>
-        <div class="meta">2024 revenue · Rahway, NJ area HQ<br/>US pharma manufacturing &amp; packaging sites</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+      <a class="company-card" href="companies/merck.html" data-name="Merck & Co." data-revenue="64.2" data-tier="large">
+        <div class="top"><h3>2. Merck & Co.</h3><div class="income">$64.2B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 sales $64.168B (Merck 10-K)<br/>Secondary pack · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/pfizer.html">
+      <a class="company-card" href="companies/pfizer.html" data-name="Pfizer" data-revenue="63.6" data-tier="large">
         <div class="top"><h3>3. Pfizer</h3><div class="income">$63.6B</div></div>
-        <div class="meta">2024 revenue · New York HQ<br/>Multiple US manufacturing / packaging sites</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $63.627B (Pfizer 10-K)<br/>Secondary pack · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/eli-lilly.html">
+      <a class="company-card" href="companies/eli-lilly.html" data-name="Eli Lilly" data-revenue="45.0" data-tier="large">
         <div class="top"><h3>4. Eli Lilly</h3><div class="income">$45.0B</div></div>
-        <div class="meta">2024 revenue · Indianapolis, IN HQ<br/>Major US expansion (IN, NC, and more)</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">Harder outreach</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $45.043B (Lilly 10-K) · US expansion<br/>New-site secondary pack cells
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/west-pharma.html" data-name="West Pharmaceutical Services" data-revenue="2.893" data-tier="medium">
+        <div class="top"><h3>5. West Pharmaceutical Services</h3><div class="income">$2.89B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $2.893B (filings) · pharma packaging components / devices<br/>Mold tend · tray pack — best mid pharma robotics target
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-    <div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+    <div class="footer">West Pharma is the practical mid-tier pharma packaging target. Large Rx kept for market context.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

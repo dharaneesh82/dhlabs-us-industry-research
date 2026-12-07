@@ -11,37 +11,110 @@
     <nav><a href="index.html">← All industries</a></nav>
     <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Furniture</span></p>
     <h1>Furniture Companies</h1>
-    <p class="subtitle">Click a company card for US plants, wood/upholstery process, revenue, and high-potential robotic-arm use cases.</p>
-
-    <div class="hero-stats">
-      <div class="stat"><div class="label">US furniture shipments</div><div class="value">$89B</div><div class="note">2022 · ~$85B in 2024</div></div>
-      <div class="stat"><div class="label">Companies below</div><div class="value">4 large</div><div class="note">Residential + office furniture</div></div>
-      <div class="stat"><div class="label">Best DHLabs angle</div><div class="value">Pack / tend</div><div class="note">Machine tend · case pack · palletize</div></div>
+    <p class="subtitle">Machine tending, upholstery handling, and carton packing — medium furniture makers are contactable.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">US furniture shipments</div><div class="value">~$85–89B</div><div class="note">Census scale</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">7</div><div class="note">4 large · 3 medium</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">Tend / pack</div><div class="note">CNC tend · carton pack</div></div></div>
+    
+    <div class="callout">
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
+
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/ashley.html">
-        <div class="top"><h3>1. Ashley Furniture Industries</h3><div class="income">$6.85B*</div></div>
-        <div class="meta">2024 sales est. (excludes retail) · Arcadia, WI<br/>Largest US furniture manufacturer (FDMC 300)</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+
+      <a class="company-card" href="companies/ashley.html" data-name="Ashley Furniture" data-revenue="6.85" data-tier="large">
+        <div class="top"><h3>1. Ashley Furniture</h3><div class="income">$6.85B*</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag" style="color:#8a4b08">ESTIMATE</span><br/>
+          2024 FDMC 300 est. $6.85B (ex-retail) · Arcadia, WI<br/>CNC tend · carton pack · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/millerknoll.html">
+      <a class="company-card" href="companies/millerknoll.html" data-name="MillerKnoll" data-revenue="3.628" data-tier="large">
         <div class="top"><h3>2. MillerKnoll</h3><div class="income">$3.63B</div></div>
-        <div class="meta">FY2024 net sales · Zeeland, MI HQ<br/>Herman Miller + Knoll office / contract furniture</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 net sales $3.628B · Zeeland, MI<br/>Component tend · pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/steelcase.html">
+      <a class="company-card" href="companies/steelcase.html" data-name="Steelcase" data-revenue="3.16" data-tier="large">
         <div class="top"><h3>3. Steelcase</h3><div class="income">$3.16B</div></div>
-        <div class="meta">FY2024 revenue · Grand Rapids, MI HQ<br/>Office furniture · US manufacturing network</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 revenue $3.160B · Grand Rapids, MI<br/>Metal tend · kitting · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/la-z-boy.html">
+      <a class="company-card" href="companies/la-z-boy.html" data-name="La-Z-Boy" data-revenue="2.047" data-tier="large">
         <div class="top"><h3>4. La-Z-Boy</h3><div class="income">$2.05B</div></div>
-        <div class="meta">FY2024 consolidated sales · Monroe, MI HQ<br/>Recliners / upholstery · US manufacturing plants</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+        <div class="meta">
+          <span class="tier-badge large">large</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          FY2024 sales $2.047B · Monroe, MI<br/>Foam/frame handle · carton pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/tempur-sealy.html" data-name="Tempur Sealy (Somnigroup)" data-revenue="4.931" data-tier="medium">
+        <div class="top"><h3>5. Tempur Sealy (Somnigroup)</h3><div class="income">$4.93B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales $4.931B (company release) · mattress manufacturing<br/>Foam handle · carton pack · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/leggett-platt.html" data-name="Leggett & Platt" data-revenue="4.384" data-tier="medium">
+        <div class="top"><h3>6. Leggett & Platt</h3><div class="income">$4.38B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net trade sales $4.384B (10-K) · components for bedding/furniture<br/>Wire/spring tend · pack — supplier beachhead
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/hni.html" data-name="HNI Corporation" data-revenue="2.526" data-tier="medium">
+        <div class="top"><h3>7. HNI Corporation</h3><div class="income">$2.53B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales $2.526B (HNI release) · Muscatine, IA office furniture<br/>Metal tend · seating pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-    <div class="footer">Same card → detail pattern as Food &amp; Beverage. *Ashley from FDMC 300 2024 sales estimate.</div>
+    <div class="footer">*Ashley from FDMC 300 estimate. Other furniture revenues FACT from filings/releases.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

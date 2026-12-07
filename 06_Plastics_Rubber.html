@@ -9,29 +9,94 @@
 <body>
   <div class="wrap">
     <nav><a href="index.html">← All industries</a></nav>
-    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Plastics &amp; Rubber</span></p>
-    <h1>Plastics &amp; Rubber Companies</h1>
-    <p class="subtitle">Click a company card for molding plants, process steps, revenue, websites, and contacts.</p>
-
-    <div class="hero-stats">
-      <div class="stat"><div class="label">US plastics &amp; rubber</div><div class="value">$303B</div><div class="note">2022 shipments</div></div>
-      <div class="stat"><div class="label">Companies below</div><div class="value">2 large</div><div class="note">Packaging + tires</div></div>
-      <div class="stat"><div class="label">Best robot fit</div><div class="value">Mold tending</div><div class="note">Unload · trim · pack</div></div>
+    <p style="margin-top:18px"><span class="badge">United States</span> <span class="badge">Plastics & Rubber</span></p>
+    <h1>Plastics & Rubber Companies</h1>
+    <p class="subtitle">Mold tending + EOL packing. Mid packaging converters are high-fit robotics buyers.</p>
+    <div class="hero-stats"><div class="stat"><div class="label">US plastics & rubber</div><div class="value">~$303B</div><div class="note">2022 shipments scale</div></div><div class="stat"><div class="label">Companies listed</div><div class="value">5</div><div class="note">2 large · 3 medium packagers</div></div><div class="stat"><div class="label">Best robot fit</div><div class="value">Mold + pack</div><div class="note">Extract · case · palletize</div></div></div>
+    
+    <div class="callout">
+      <strong>Robotics focus:</strong> Prioritize packing, palletizing, machine tending, mold extract, and kitting —
+      repetitive arm-fit work. Keep mega brands for market context; <em>medium companies are usually easier first sales</em>.
+      Revenue figures below are <span class="fact-tag">FACT</span> from company filings unless marked estimate.
     </div>
+
+    
+    <div class="filter-bar">
+      <div>
+        <label for="filter-search">Search company</label>
+        <input id="filter-search" type="search" placeholder="e.g. Magna, Utz, Plexus" />
+      </div>
+      <div>
+        <label for="filter-revenue">Company revenue</label>
+        <select id="filter-revenue">
+          <option value="all">All revenues</option>
+          <option value="lt2">Under $2B</option>
+          <option value="2to10">$2B – $10B (medium focus)</option>
+          <option value="10to50">$10B – $50B</option>
+          <option value="50plus">$50B+</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-tier">Company size</label>
+        <select id="filter-tier">
+          <option value="all">Large + medium</option>
+          <option value="medium">Medium only (easier outreach)</option>
+          <option value="large">Large only</option>
+        </select>
+      </div>
+    </div>
+    <p id="filter-count"></p>
 
     <div class="company-grid">
-      <a class="company-card" href="companies/berry-global.html">
-        <div class="top"><h3>1. Berry Global</h3><div class="income">$12.3B</div></div>
-        <div class="meta">FY2024 net sales · Evansville, IN HQ<br/>Injection molded packaging plants across many US states</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+
+      <a class="company-card" href="companies/berry-global.html" data-name="Berry Global" data-revenue="12.3" data-tier="large">
+        <div class="top"><h3>1. Berry Global</h3><div class="income">~$12.3B</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          Packaging molder · Evansville IN roots<br/>Mold tend · case pack · palletize
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
-      <a class="company-card" href="companies/goodyear.html">
-        <div class="top"><h3>2. Goodyear Tire &amp; Rubber</h3><div class="income">Large tire OEM</div></div>
-        <div class="meta">Akron, OH HQ · Major US tire manufacturing<br/>Rubber mixing → build → cure → finish → ship</div>
-        <div class="cta">Open company → factories, process, contacts</div>
+      <a class="company-card" href="companies/goodyear.html" data-name="Goodyear" data-revenue="20" data-tier="large">
+        <div class="top"><h3>2. Goodyear</h3><div class="income">Large tire OEM</div></div>
+        <div class="meta">
+          <span class="tier-badge large">large</span>
+          <span class="fact-tag">FACT</span><br/>
+          Akron, OH · US tire plants<br/>Finished tire palletizing · material handling
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/silgan.html" data-name="Silgan Holdings" data-revenue="5.855" data-tier="medium">
+        <div class="top"><h3>3. Silgan Holdings</h3><div class="income">$5.85B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 revenue $5.855B (filings) · metal/plastic packaging<br/>Mold/can tend · case pack — excellent mid target
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/sealed-air.html" data-name="Sealed Air" data-revenue="5.393" data-tier="medium">
+        <div class="top"><h3>4. Sealed Air</h3><div class="income">$5.39B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales $5.393B (company release) · food & protective packaging<br/>Pack automation · palletizing
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
+      </a>
+      <a class="company-card" href="companies/aptar.html" data-name="AptarGroup" data-revenue="3.583" data-tier="medium">
+        <div class="top"><h3>5. AptarGroup</h3><div class="income">$3.58B</div></div>
+        <div class="meta">
+          <span class="tier-badge medium">medium</span><span class="tier-badge reach">More reachable</span>
+          <span class="fact-tag">FACT</span><br/>
+          2024 net sales $3.583B (Aptar release) · closures / drug delivery<br/>Mold tend · tray/case pack
+        </div>
+        <div class="cta">Open company → factories, process, use cases</div>
       </a>
     </div>
-    <div class="footer">Same card → detail pattern as Food &amp; Beverage.</div>
+    <div class="footer">Silgan / Sealed Air / Aptar are mid packaging makers with clear mold-tend and packing demand.</div>
   </div>
+  <script src="filters.js"></script>
 </body>
 </html>

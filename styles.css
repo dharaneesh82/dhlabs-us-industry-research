@@ -179,6 +179,62 @@ ul { padding-left: 20px; }
   font-size: 12px;
   color: var(--muted);
 }
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 10px;
+  margin: 18px 0 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.filter-bar label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.filter-bar input,
+.filter-bar select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  background: #fff;
+  color: var(--ink);
+}
+#filter-count {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+.tier-badge {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 999px;
+  margin-right: 6px;
+}
+.tier-badge.large { background: #e8eef5; color: var(--blue); }
+.tier-badge.medium { background: var(--accent-soft); color: var(--accent); }
+.tier-badge.reach { background: var(--warn-soft); color: var(--warn); }
+.fact-tag {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-left: 6px;
+}
 .company-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -194,6 +250,9 @@ ul { padding-left: 20px; }
   text-decoration: none;
   color: inherit;
   transition: border-color 0.15s, box-shadow 0.15s;
+}
+@media (max-width: 700px) {
+  .filter-bar { grid-template-columns: 1fr; }
 }
 .company-card:hover {
   border-color: var(--accent);
